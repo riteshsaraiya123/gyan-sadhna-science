@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NMMS MAT (Part 1) Quiz Set 5 - Ritesh Saraiya</title>
+    <title>NMMS Science Quiz - Std 7 Chapters 1 to 3 - Ritesh Saraiya</title>
     <style>
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f3f4; margin: 0; padding: 20px; }
-        .quiz-container { max-width: 750px; margin: 0 auto; background: #ffffff; padding: 25px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); border-top: 6px solid #8e44ad; }
+        .quiz-container { max-width: 750px; margin: 0 auto; background: #ffffff; padding: 25px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); border-top: 6px solid #16a085; }
         h2 { color: #1a237e; text-align: center; margin-bottom: 20px; font-size: 22px; }
-        .question-box { margin-bottom: 20px; padding: 15px; background: #f9f9f9; border-radius: 8px; border-left: 4px solid #8e44ad; }
+        .question-box { margin-bottom: 20px; padding: 15px; background: #f9f9f9; border-radius: 8px; border-left: 4px solid #16a085; }
         .question-title { font-weight: bold; color: #333; margin-bottom: 10px; font-size: 15.5px; }
         .options label { display: block; margin-bottom: 8px; cursor: pointer; font-size: 14.5px; color: #444; }
-        .btn-submit { display: block; width: 100%; background: #8e44ad; color: white; padding: 14px; border: none; border-radius: 8px; font-size: 18px; font-weight: bold; cursor: pointer; margin-top: 20px; transition: 0.3s; }
-        .btn-submit:hover { background: #732d91; }
+        .btn-submit { display: block; width: 100%; background: #16a085; color: white; padding: 14px; border: none; border-radius: 8px; font-size: 18px; font-weight: bold; cursor: pointer; margin-top: 20px; transition: 0.3s; }
+        .btn-submit:hover { background: #117a65; }
         #result-box { display: none; margin-top: 20px; padding: 15px; background: #e8f8f5; border: 2px solid #27ae60; border-radius: 8px; font-size: 16px; color: #0e6655; }
         .summary-item { margin-top: 10px; padding: 8px; background: #fff; border-left: 3px solid #c0392b; font-size: 14px; }
         .credit-box { background-color: #efebe9; border: 1px dashed #5d4037; padding: 10px; text-align: center; font-weight: bold; margin: 20px 0; border-radius: 4px; font-size: 14px; }
@@ -22,226 +22,232 @@
 <body>
 
 <div class="quiz-container">
-    <h2>🧠 NMMS પરીક્ષા - ભાગ-૧ (MAT) સેટ-૫<br><span style="font-size: 15px; color: #8e44ad;">માનસિક યોગ્યતા કસોટી - વિશેષ ૨૦ પ્રશ્નો</span></h2>
+    <h2>🎯 NMMS પરીક્ષા - વિજ્ઞાન ક્વિઝ (ધોરણ ૭)<br><span style="font-size: 15px; color: #16a085;">પ્રકરણ ૧ (વનસ્પતિમાં પોષણ), પ્રકરણ ૨ (પ્રાણીઓમાં પોષણ) અને પ્રકરણ ૩ (ઉષ્મા)</span></h2>
 
     <form id="quizForm">
+        <!-- પ્રકરણ ૧: વનસ્પતિમાં પોષણ (પ્રશ્ન 1 થી 7) -->
+        
         <!-- Q1 -->
-        <div class="question-box" data-qname="q1" data-correct-ans="49">
-            <div class="question-title">1. સંખ્યા શ્રેણી પૂર્ણ કરો: 1, 4, 9, 16, 25, 36, ?</div>
+        <div class="question-box" data-qname="q1" data-correct-ans="પર્ણરંધ્ર (Stomata)">
+            <div class="question-title">1. વનસ્પતિના પર્ણમાં આવેલા નાના છિદ્રો કે જેના દ્વારા વાતાવરણમાંથી કાર્બન ડાયોક્સાઈડ લેવામાં આવે છે, તેને શું કહે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q1" value="42"> A) 42</label>
-                <label><input type="radio" name="q1" value="48"> B) 48</label>
-                <label><input type="radio" name="q1" value="49"> C) 49</label>
-                <label><input type="radio" name="q1" value="64"> D) 64</label>
+                <label><input type="radio" name="q1" value="હરિતદ્રવ્ય"> A) હરિતદ્રવ્ય</label>
+                <label><input type="radio" name="q1" value="પર્ણરંધ્ર (Stomata)"> B) પર્ણરંધ્ર (Stomata)</label>
+                <label><input type="radio" name="q1" value="પર્ણદંડ"> C) પર્ણદંડ</label>
+                <label><input type="radio" name="q1" value="મૂળરોમ"> D) મૂળરોમ</label>
             </div>
         </div>
 
         <!-- Q2 -->
-        <div class="question-box" data-qname="q2" data-correct-ans="મહાત્મા ગાંધી">
-            <div class="question-title">2. સમાન સંબંધ પૂર્ણ કરો: લોખંડી પુરુષ : સરદાર પટેલ :: રાષ્ટ્રપિતા : ?</div>
+        <div class="question-box" data-qname="q2" data-correct-ans="અમરવેલ">
+            <div class="question-title">2. નીચેનામાંથી કઈ વનસ્પતિ 'પરોપજીવી' (Parasite) પોષણ પદ્ધતિ ધરાવે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q2" value="જવાહરલાલ નેહરુ"> A) જવાહરલાલ નેહરુ</label>
-                <label><input type="radio" name="q2" value="સુભાષચંદ્ર બોઝ"> B) સુભાષચંદ્ર બોઝ</label>
-                <label><input type="radio" name="q2" value="મહાત્મા ગાંધી"> C) મહાત્મા ગાંધી</label>
-                <label><input type="radio" name="q2" value="ડૉ. આંબેડકર"> D) ડૉ. આંબેડકર</label>
+                <label><input type="radio" name="q2" value="કળશપર્ણ"> A) કળશપર્ણ</label>
+                <label><input type="radio" name="q2" value="અમરવેલ"> B) અમરવેલ</label>
+                <label><input type="radio" name="q2" value="બિલાડીનો ટોપ"> C) બિલાડીનો ટોપ</label>
+                <label><input type="radio" name="q2" value="લીમડો"> D) લીમડો</label>
             </div>
         </div>
 
         <!-- Q3 -->
-        <div class="question-box" data-qname="q3" data-correct-ans="29">
-            <div class="question-title">3. નીચેનામાંથી અલગ પડતી (અસંગત) સંખ્યા શોધો: 15, 21, 27, 29</div>
+        <div class="question-box" data-qname="q3" data-correct-ans="કળશપર્ણ (Pitcher plant)">
+            <div class="question-title">3. નીચેનામાંથી કઈ વનસ્પતિ કીટકોને પકડીને તેનું પાચન કરે છે (કીટાહારી વનસ્પતિ છે)?</div>
             <div class="options">
-                <label><input type="radio" name="q3" value="15"> A) 15</label>
-                <label><input type="radio" name="q3" value="21"> B) 21</label>
-                <label><input type="radio" name="q3" value="27"> C) 27</label>
-                <label><input type="radio" name="q3" value="29"> D) 29</label>
+                <label><input type="radio" name="q3" value="અમરવેલ"> A) અમરવેલ</label>
+                <label><input type="radio" name="q3" value="ગુલાબ"> B) ગુલાબ</label>
+                <label><input type="radio" name="q3" value="કળશપર્ણ (Pitcher plant)"> C) કળશપર્ણ (Pitcher plant)</label>
+                <label><input type="radio" name="q3" value="જાસૂદ"> D) જાસૂદ</label>
             </div>
         </div>
 
         <!-- Q4 -->
-        <div class="question-box" data-qname="q4" data-correct-ans="12345">
-            <div class="question-title">4. જો સાંકેતિક ભાષામાં APPLE ને 12234 લખાય અને PEARL ને 24153 લખાય, તો PALE ને કેવી રીતે લખાશે?</div>
+        <div class="question-box" data-qname="q4" data-correct-ans="સૂર્ય">
+            <div class="question-title">4. પૃથ્વી પરના તમામ સજીવો માટે ઊર્જાનો અદ્વિતીય અને મુખ્ય સ્ત્રોત કયો છે?</div>
             <div class="options">
-                <label><input type="radio" name="q4" value="2134"> A) 2134</label>
-                <label><input type="radio" name="q4" value="2143"> B) 2143</label>
-                <label><input type="radio" name="q4" value="1234"> C) 1234</label>
-                <label><input type="radio" name="q4" value="2314"> D) 2314</label>
+                <label><input type="radio" name="q4" value="સૂર્ય"> A) સૂર્ય</label>
+                <label><input type="radio" name="q4" value="ચંદ્ર"> B) ચંદ્ર</label>
+                <label><input type="radio" name="q4" value="પવન"> C) પવન</label>
+                <label><input type="radio" name="q4" value="પાણી"> D) પાણી</label>
             </div>
         </div>
 
         <!-- Q5 -->
-        <div class="question-box" data-qname="q5" data-correct-ans="MNO">
-            <div class="question-title">5. મૂળાક્ષર શ્રેણી પૂર્ણ કરો: ABC, EFG, IJK, ?</div>
+        <div class="question-box" data-qname="q5" data-correct-ans="રાઈઝોબિયમ">
+            <div class="question-title">5. કઠોળ વર્ગની વનસ્પતિના મૂળમાં કયા બેક્ટેરિયા વસવાટ કરે છે જે વાતાવરણના નાઈટ્રોજનનું સ્થાપન કરે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q5" value="LMN"> A) LMN</label>
-                <label><input type="radio" name="q5" value="MNO"> B) MNO</label>
-                <label><input type="radio" name="q5" value="NOP"> C) NOP</label>
-                <label><input type="radio" name="q5" value="OPQ"> D) OPQ</label>
+                <label><input type="radio" name="q5" value="લેક્ટોબેસિલસ"> A) લેક્ટોબેસિલસ</label>
+                <label><input type="radio" name="q5" value="રાઈઝોબિયમ"> B) રાઈઝોબિયમ</label>
+                <label><input type="radio" name="q5" value="અમીબા"> C) અમીબા</label>
+                <label><input type="radio" name="q5" value="પેરામીશિયમ"> D) પેરામીશિયમ</label>
             </div>
         </div>
 
         <!-- Q6 -->
-        <div class="question-box" data-qname="q6" data-correct-ans="દક્ષિણ">
-            <div class="question-title">6. કમલેશ ઉત્તર-પશ્ચિમ (વાયવ્ય) દિશા તરફ મોં રાખીને ઊભો છે. જો તે ઘડિયાળના કાંટાની દિશામાં ૧૩૫° ફરે, તો તેનું મોં કઈ દિશા તરફ હશે?</div>
+        <div class="question-box" data-qname="q6" data-correct-ans="લીલ અને ફૂગ">
+            <div class="question-title">6. 'લાઈકેન' (Lichen) માં કયા બે સજીવો વચ્ચે સહજીવન (Symbiosis) જોવા મળે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q6" value="પૂર્વ"> A) પૂર્વ</label>
-                <label><input type="radio" name="q6" value="દક્ષિણ"> B) દક્ષિણ</label>
-                <label><input type="radio" name="q6" value="પશ્ચિમ"> C) પશ્ચિમ</label>
-                <label><input type="radio" name="q6" value="ઉત્તર-પૂર્વ"> D) ઉત્તર-પૂર્વ</label>
+                <label><input type="radio" name="q6" value="લીલ અને ફૂગ"> A) લીલ અને ફૂગ</label>
+                <label><input type="radio" name="q6" value="બેક્ટેરિયા અને વાયરસ"> B) બેક્ટેરિયા અને વાયરસ</label>
+                <label><input type="radio" name="q6" value="અમીબા અને લીલ"> C) અમીબા અને લીલ</label>
+                <label><input type="radio" name="q6" value="ફૂગ અને બેક્ટેરિયા"> D) ફૂગ અને બેક્ટેરિયા</label>
             </div>
         </div>
 
         <!-- Q7 -->
-        <div class="question-box" data-qname="q7" data-correct-ans="12">
-            <div class="question-title">7. એક સમઘન (Cube) ની બધી સપાટીઓ પર રંગ લગાવ્યા બાદ તેના ૨૭ સરખા નાના ટુકડા કરવામાં આવે છે, તો કેટલા નાના સમઘનની માત્ર 'બે બાજુ' રંગેલી હશે?</div>
+        <div class="question-box" data-qname="q7" data-correct-ans="કાર્બોદિત (સ્ટાર્ચ) અને ઓક્સિજન">
+            <div class="question-title">7. પ્રકાશસંશ્લેષણની ક્રિયા દરમિયાન વનસ્પતિ કયા બે મુખ્ય પદાર્થો ઉત્પન્ન કરે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q7" value="6"> A) 6</label>
-                <label><input type="radio" name="q7" value="8"> B) 8</label>
-                <label><input type="radio" name="q7" value="12"> C) 12</label>
-                <label><input type="radio" name="q7" value="1"> D) 1</label>
+                <label><input type="radio" name="q7" value="પ્રોટીન અને નાઈટ્રોજન"> A) પ્રોટીન અને નાઈટ્રોજન</label>
+                <label><input type="radio" name="q7" value="કાર્બોદિત (સ્ટાર્ચ) અને ઓક્સિજન"> B) કાર્બોદિત (સ્ટાર્ચ) અને ઓક્સિજન</label>
+                <label><input type="radio" name="q7" value="ચરબી અને કાર્બન ડાયોક્સાઈડ"> C) ચરબી અને કાર્બન ડાયોક્સાઈડ</label>
+                <label><input type="radio" name="q7" value="વિટામિન અને પાણી"> D) વિટામિન અને પાણી</label>
             </div>
         </div>
 
+        <!-- પ્રકરણ ૨: પ્રાણીઓમાં પોષણ (પ્રશ્ન 8 થી 14) -->
+
         <!-- Q8 -->
-        <div class="question-box" data-qname="q8" data-correct-ans="દાદી">
-            <div class="question-title">8. એક છોકરાનો પરિચય આપતા મીનાએ કહ્યું, "તે મારા સસરાના એકમાત્ર પુત્રનો પુત્ર છે." તો મીનાનો તે છોકરા સાથે શું સંબંધ છે?</div>
+        <div class="question-box" data-qname="q8" data-correct-ans="નાનું આંતરડું">
+            <div class="question-title">8. મનુષ્યના પાચનતંત્રના કયા અંગમાં ખોરાકનું સંપૂર્ણ પાચન અને શોષણ થાય છે?</div>
             <div class="options">
-                <label><input type="radio" name="q8" value="માતા"> A) માતા</label>
-                <label><input type="radio" name="q8" value="દાદી"> B) દાદી</label>
-                <label><input type="radio" name="q8" value="કાકી"> C) કાકી</label>
-                <label><input type="radio" name="q8" value="બહેન"> D) બહેન</label>
+                <label><input type="radio" name="q8" value="જઠર"> A) જઠર</label>
+                <label><input type="radio" name="q8" value="મોટું આંતરડું"> B) મોટું આંતરડું</label>
+                <label><input type="radio" name="q8" value="નાનું આંતરડું"> C) નાનું આંતરડું</label>
+                <label><input type="radio" name="q8" value="અન્નનળી"> D) અન્નનળી</label>
             </div>
         </div>
 
         <!-- Q9 -->
-        <div class="question-box" data-qname="q9" data-correct-ans="8:30">
-            <div class="question-title">9. જો સાચી ઘડિયાળમાં ૩:૩૦ વાગ્યા હોય, તો અરીસામાં (Mirror Image) જોતાં તે ઘડિયાળમાં કેટલા વાગ્યા દેખાશે?</div>
+        <div class="question-box" data-qname="q9" data-correct-ans="યકૃત (Liver)">
+            <div class="question-title">9. માનવ શરીરની સૌથી મોટી ગ્રંથિ કઈ છે જે પિત્તરસનો સ્ત્રાવ કરે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q9" value="9:30"> A) 9:30</label>
-                <label><input type="radio" name="q9" value="8:30"> B) 8:30</label>
-                <label><input type="radio" name="q9" value="7:30"> C) 7:30</label>
-                <label><input type="radio" name="q9" value="6:30"> D) 6:30</label>
+                <label><input type="radio" name="q9" value="સ્વાદુપિંડ"> A) સ્વાદુપિંડ</label>
+                <label><input type="radio" name="q9" value="લાળગ્રંથિ"> B) લાળગ્રંથિ</label>
+                <label><input type="radio" name="q9" value="યકૃત (Liver)"> C) યકૃત (Liver)</label>
+                <label><input type="radio" name="q9" value="જઠરગ્રંથિ"> D) જઠરગ્રંથિ</label>
             </div>
         </div>
 
         <!-- Q10 -->
-        <div class="question-box" data-qname="q10" data-correct-ans="17">
-            <div class="question-title">10. ૩૫ વિદ્યાર્થીઓની એક હરોળમાં કવિતા જમણી બાજુથી ૧૯ મા ક્રમે બેઠી છે, તો ડાબી બાજુથી તેનો ક્રમ કયો હશે?</div>
+        <div class="question-box" data-qname="q10" data-correct-ans="મોટું આંતરડું">
+            <div class="question-title">10. અપાચિત ખોરાકમાંથી પાણી અને કેટલાક ક્ષારોનું શોષણ મુખ્યત્વે કયા અંગમાં થાય છે?</div>
             <div class="options">
-                <label><input type="radio" name="q10" value="16"> A) 16</label>
-                <label><input type="radio" name="q10" value="17"> B) 17</label>
-                <label><input type="radio" name="q10" value="18"> C) 18</label>
-                <label><input type="radio" name="q10" value="15"> D) 15</label>
+                <label><input type="radio" name="q10" value="જઠર"> A) જઠર</label>
+                <label><input type="radio" name="q10" value="નાનું આંતરડું"> B) નાનું આંતરડું</label>
+                <label><input type="radio" name="q10" value="મોટું આંતરડું"> C) મોટું આંતરડું</label>
+                <label><input type="radio" name="q10" value="મળાશય"> D) મળાશય</label>
             </div>
         </div>
 
         <!-- Q11 -->
-        <div class="question-box" data-qname="q11" data-correct-ans="100">
-            <div class="question-title">11. સમાન સંબંધ પૂર્ણ કરો: 8 : 64 :: 10 : ?</div>
+        <div class="question-box" data-qname="q11" data-correct-ans="ચરબી">
+            <div class="question-title">11. પિત્તરસ (Bile juice) ખોરાકના કયા ઘટકના પાચનમાં મહત્વનો ભાગ ભજવે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q11" value="80"> A) 80</label>
-                <label><input type="radio" name="q11" value="90"> B) 90</label>
-                <label><input type="radio" name="q11" value="100"> C) 100</label>
-                <label><input type="radio" name="q11" value="120"> D) 120</label>
+                <label><input type="radio" name="q11" value="કાર્બોદિત"> A) કાર્બોદિત</label>
+                <label><input type="radio" name="q11" value="પ્રોટીન"> B) પ્રોટીન</label>
+                <label><input type="radio" name="q11" value="ચરબી"> C) ચરબી</label>
+                <label><input type="radio" name="q11" value="વિટામિન"> D) વિટામિન</label>
             </div>
         </div>
 
         <!-- Q12 -->
-        <div class="question-box" data-qname="q12" data-correct-ans="સોમવાર">
-            <div class="question-title">12. જો આજે બુધવાર હોય, તો આજથી બરાબર ૨૬ દિવસ પછી કયો વાર આવશે?</div>
+        <div class="question-box" data-qname="q12" data-correct-ans="ખોટા પગ (Pseudopodia)">
+            <div class="question-title">12. એકકોષી સજીવ અમીબા શેના દ્વારા ખોરાક પકડે છે અને હલનચલન કરે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q12" value="રવિવાર"> A) રવિવાર</label>
-                <label><input type="radio" name="q12" value="સોમવાર"> B) સોમવાર</label>
-                <label><input type="radio" name="q12" value="મંગળવાર"> C) મંગળવાર</label>
-                <label><input type="radio" name="q12" value="ગુરુવાર"> D) ગુરુવાર</label>
+                <label><input type="radio" name="q12" value="પક્ષ્મો"> A) પક્ષ્મો</label>
+                <label><input type="radio" name="q12" value="ખોટા પગ (Pseudopodia)"> B) ખોટા પગ (Pseudopodia)</label>
+                <label><input type="radio" name="q12" value="સૂત્રાંગો"> C) સૂત્રાંગો</label>
+                <label><input type="radio" name="q12" value="કશા"> D) કશા</label>
             </div>
         </div>
 
         <!-- Q13 -->
-        <div class="question-box" data-qname="q13" data-correct-ans="દવા → રોગ → ડોક્ટર → નિદાન → સાજા થવું">
-            <div class="question-title">13. નીચેના શબ્દોને અર્થપૂર્ણ ક્રમમાં ગોઠવો: (1) નિદાન (2) રોગ (3) સાજા થવું (4) ડોક્ટર (5) દવા</div>
+        <div class="question-box" data-qname="q13" data-correct-ans="રસાંકુરો (Villi)">
+            <div class="question-title">13. નાના આંતરડાની અંદરની દીવાલમાં આવેલા હજારો આંગળીઓ જેવા નાના પ્રવર્ધો કે જે પાચિત ખોરાકનું શોષણ કરે છે, તેને શું કહે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q13" value="રોગ → ડોક્ટર → નિદાન → દવા → સાજા થવું"> A) રોગ → ડોક્ટર → નિદાન → દવા → સાજા થવું</label>
-                <label><input type="radio" name="q13" value="ડોક્ટર → રોગ → દવા → નિદાન → સાજા થવું"> B) ડોક્ટર → રોગ → દવા → નિદાન → સાજા થવું</label>
-                <label><input type="radio" name="q13" value="રોગ → નિદાન → ડોક્ટર → દવા → સાજા થવું"> C) રોગ → નિદાન → ડોક્ટર → દવા → સાજા થવું</label>
-                <label><input type="radio" name="q13" value="દવા → રોગ → ડોક્ટર → નિદાન → સાજા થવું"> D) દવા → રોગ → ડોક્ટર → નિદાન → સાજા થવું</label>
+                <label><input type="radio" name="q13" value="શ્લેષ્મ"> A) શ્લેષ્મ</label>
+                <label><input type="radio" name="q13" value="રસાંકુરો (Villi)"> B) રસાંકુરો (Villi)</label>
+                <label><input type="radio" name="q13" value="અન્નધાની"> C) અન્નધાની</label>
+                <label><input type="radio" name="q13" value="પિત્તાશય"> D) પિત્તાશય</label>
             </div>
         </div>
 
         <!-- Q14 -->
-        <div class="question-box" data-qname="q14" data-correct-ans="17">
-            <div class="question-title">14. જો '×' નો અર્થ '+', '÷' નો અર્થ '-', '+' નો અર્થ '×' અને '-' નો અર્થ '÷' હોય, તો 20 - 5 + 3 × 6 ÷ 1 = કેટલા?</div>
+        <div class="question-box" data-qname="q14" data-correct-ans="સેલ્યુલોઝ">
+            <div class="question-title">14. ઘાસ ખાનારા પ્રાણીઓ (જેમ કે ગાય, ભેંસ) ઘાસમાં રહેલા કયા કાર્બોદિતનું પાચન કરી શકે છે, જે મનુષ્ય કરી શકતો નથી?</div>
             <div class="options">
-                <label><input type="radio" name="q14" value="15"> A) 15</label>
-                <label><input type="radio" name="q14" value="17"> B) 17</label>
-                <label><input type="radio" name="q14" value="19"> C) 19</label>
-                <label><input type="radio" name="q14" value="21"> D) 21</label>
+                <label><input type="radio" name="q14" value="સ્ટાર્ચ"> A) સ્ટાર્ચ</label>
+                <label><input type="radio" name="q14" value="ગ્લુકોઝ"> B) ગ્લુકોઝ</label>
+                <label><input type="radio" name="q14" value="સેલ્યુલોઝ"> C) સેલ્યુલોઝ</label>
+                <label><input type="radio" name="q14" value="સુક્રોઝ"> D) સુક્રોઝ</label>
             </div>
         </div>
 
+        <!-- પ્રકરણ ૩: ઉષ્મા (પ્રશ્ન 15 થી 20) -->
+
         <!-- Q15 -->
-        <div class="question-box" data-qname="q15" data-correct-ans="માસી">
-            <div class="question-title">15. અસંગત સંબંધ શોધો: માતા, બહેન, કાકી, મામા</div>
+        <div class="question-box" data-qname="q15" data-correct-ans="37 °C">
+            <div class="question-title">15. તંદુરસ્ત મનુષ્યના શરીરનું સામાન્ય તાપમાન સેલ્સિયસ માપક્રમમાં કેટલું હોય છે?</div>
             <div class="options">
-                <label><input type="radio" name="q15" value="માતા"> A) માતા</label>
-                <label><input type="radio" name="q15" value="બહેન"> B) બહેન</label>
-                <label><input type="radio" name="q15" value="કાકી"> C) કાકી</label>
-                <label><input type="radio" name="q15" value="મામા"> D) મામા</label>
+                <label><input type="radio" name="q15" value="35 °C"> A) 35 °C</label>
+                <label><input type="radio" name="q15" value="37 °C"> B) 37 °C</label>
+                <label><input type="radio" name="q15" value="42 °C"> C) 42 °C</label>
+                <label><input type="radio" name="q15" value="98.6 °C"> D) 98.6 °C</label>
             </div>
         </div>
 
         <!-- Q16 -->
-        <div class="question-box" data-qname="q16" data-correct-ans="22">
-            <div class="question-title">16. ખૂટતો અંક શોધો: 5, 6, 9, 14, 21, ?</div>
+        <div class="question-box" data-qname="q16" data-correct-ans="35 °C થી 42 °C">
+            <div class="question-title">16. ક્લિનિકલ થર્મોમીટર (તબીબી થર્મોમીટર) વડે કેટલા ગાળા સુધીનું તાપમાન માપી શકાય છે?</div>
             <div class="options">
-                <label><input type="radio" name="q16" value="28"> A) 28</label>
-                <label><input type="radio" name="q16" value="30"> B) 30</label>
-                <label><input type="radio" name="q16" value="32"> C) 32</label>
-                <label><input type="radio" name="q16" value="27"> D) 27</label>
+                <label><input type="radio" name="q16" value="-10 °C થી 110 °C"> A) -10 °C થી 110 °C</label>
+                <label><input type="radio" name="q16" value="0 °C થી 100 °C"> B) 0 °C થી 100 °C</label>
+                <label><input type="radio" name="q16" value="35 °C થી 42 °C"> C) 35 °C થી 42 °C</label>
+                <label><input type="radio" name="q16" value="20 °C થી 50 °C"> D) 20 °C થી 50 °C</label>
             </div>
         </div>
 
         <!-- Q17 -->
-        <div class="question-box" data-qname="q17" data-correct-ans="સોનું">
-            <div class="question-title">17. અસંગત શબ્દ શોધો: લોખંડ, તાંબુ, પિત્તળ, એલ્યુમિનિયમ</div>
+        <div class="question-box" data-qname="q17" data-correct-ans="ઉષ્માવહન (Conduction)">
+            <div class="question-title">17. સ્ટીલની ચમચીનો એક છેડો ગરમ પાણીમાં ડૂબાડતા તેનો બીજો છેડો પણ ગરમ થઈ જાય છે. ઉષ્માના પ્રસરણની આ રીતને શું કહે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q17" value="લોખંડ"> A) લોખંડ</label>
-                <label><input type="radio" name="q17" value="તાંબુ"> B) તાંબુ</label>
-                <label><input type="radio" name="q17" value="પિત્તળ"> C) પિત્તળ</label>
-                <label><input type="radio" name="q17" value="એલ્યુમિનિયમ"> D) એલ્યુમિનિયમ</label>
+                <label><input type="radio" name="q17" value="ઉષ્માવહન (Conduction)"> A) ઉષ્માવહન (Conduction)</label>
+                <label><input type="radio" name="q17" value="ઉષ્માનયન (Convection)"> B) ઉષ્માનયન (Convection)</label>
+                <label><input type="radio" name="q17" value="ઉષ્માવિકિરણ (Radiation)"> C) ઉષ્માવિકિરણ (Radiation)</label>
+                <label><input type="radio" name="q17" value="બાષ્પીભવન"> D) બાષ્પીભવન</label>
             </div>
         </div>
 
         <!-- Q18 -->
-        <div class="question-box" data-qname="q18" data-correct-ans="12">
-            <div class="question-title">18. એક પાંજરામાં કેટલાક સસલાં અને કેટલાક કબૂતર છે. જો તેમના માથા ગણવામાં આવે તો ૩૫ થાય છે અને પગ ગણવામાં આવે તો ૯૦ થાય છે, તો પાંજરામાં સસલાં કેટલા હશે?</div>
+        <div class="question-box" data-qname="q18" data-correct-ans="ઉષ્માવિકિરણ (Radiation)">
+            <div class="question-title">18. સૂર્યમાંથી ઉષ્મા (ગરમી) કઈ પ્રક્રિયા દ્વારા પૃથ્વી સુધી પહોંચે છે?</div>
             <div class="options">
-                <label><input type="radio" name="q18" value="10"> A) 10</label>
-                <label><input type="radio" name="q18" value="15"> B) 15</label>
-                <label><input type="radio" name="q18" value="20"> C) 20</label>
-                <label><input type="radio" name="q18" value="25"> D) 25</label>
+                <label><input type="radio" name="q18" value="ઉષ્માવહન"> A) ઉષ્માવહન</label>
+                <label><input type="radio" name="q18" value="ઉષ્માનયન"> B) ઉષ્માનયન</label>
+                <label><input type="radio" name="q18" value="ઉષ્માવિકિરણ (Radiation)"> C) ઉષ્માવિકિરણ (Radiation)</label>
+                <label><input type="radio" name="q18" value="પરાવર્તન"> D) પરાવર્તન</label>
             </div>
         </div>
 
         <!-- Q19 -->
-        <div class="question-box" data-qname="q19" data-correct-ans="25">
-            <div class="question-title">19. સંખ્યા શ્રેણીમાં ખોટો અંક શોધો: 2, 5, 10, 17, 25, 37, 50</div>
+        <div class="question-box" data-qname="q19" data-correct-ans="લાઈક/ખાંચ (Kink) પારાને નીચે ઊતરતો અટકાવે છે">
+            <div class="question-title">19. ક્લિનિકલ થર્મોમીટરને મોંમાંથી બહાર કાઢ્યા પછી પણ તેમાં પારાનું સ્તર તરત નીચે કેમ ઊતરી જતું નથી?</div>
             <div class="options">
-                <label><input type="radio" name="q19" value="10"> A) 10</label>
-                <label><input type="radio" name="q19" value="17"> B) 17</label>
-                <label><input type="radio" name="q19" value="25"> C) 25</label>
-                <label><input type="radio" name="q19" value="37"> D) 37</label>
+                <label><input type="radio" name="q19" value="તેમાં પાણી ભરેલું હોય છે"> A) તેમાં પાણી ભરેલું હોય છે</label>
+                <label><input type="radio" name="q19" value="લાઈક/ખાંચ (Kink) પારાને નીચે ઊતરતો અટકાવે છે"> B) તેમાં રહેલી ખાંચ (Kink) પારાને નીચે ઊતરતો અટકાવે છે</label>
+                <label><input type="radio" name="q19" value="તે પ્લાસ્ટિકનું બનેલું હોય છે"> C) તે પ્લાસ્ટિકનું બનેલું હોય છે</label>
+                <label><input type="radio" name="q19" value="પારો જામી જાય છે"> D) પારો જામી જાય છે</label>
             </div>
         </div>
 
         <!-- Q20 -->
-        <div class="question-box" data-qname="q20" data-correct-ans="40">
-            <div class="question-title">20. જો A એ B કરતાં ઊંચો છે, C એ A કરતાં ઊંચો છે, D એ C કરતાં ઊંચો છે અને E સૌથી ઊંચો છે. જો તેમને ઊંચાઈના ક્રમમાં ગોઠવવામાં આવે, તો બરાબર વચ્ચે કોણ આવશે?</div>
+        <div class="question-box" data-qname="q20" data-correct-ans="પ્લાસ્ટિક">
+            <div class="question-title">20. નીચેનામાંથી કયો પદાર્થ ઉષ્માનો 'અવાહક' (મંદવાહક) છે?</div>
             <div class="options">
-                <label><input type="radio" name="q20" value="A"> A) A</label>
-                <label><input type="radio" name="q20" value="B"> B) B</label>
-                <label><input type="radio" name="q20" value="C"> C) C</label>
-                <label><input type="radio" name="q20" value="D"> D) D</label>
+                <label><input type="radio" name="q20" value="તાંબુ"> A) તાંબુ</label>
+                <label><input type="radio" name="q20" value="એલ્યુમિનિયમ"> B) એલ્યુમિનિયમ</label>
+                <label><input type="radio" name="q20" value="લોખંડ"> C) લોખંડ</label>
+                <label><input type="radio" name="q20" value="પ્લાસ્ટિક"> D) પ્લાસ્ટિક</label>
             </div>
         </div>
 
@@ -258,28 +264,6 @@
 </div>
 
 <script>
-    // દરેક પ્રશ્નના સાચા જવાબોની ખાતરી કરતું ઓટો-વેરિફિકેશન
-    document.addEventListener("DOMContentLoaded", function() {
-        const answerFixes = {
-            "q4": "2134",   // P=2, A=1, L=3, E=4
-            "q6": "પૂર્વ",  // વાયવ્ય + 135° ઘડિયાળની દિશામાં = પૂર્વ
-            "q8": "માતા",   // સસરાનો એકમાત્ર પુત્ર = પતિ, પતિનો પુત્ર = પોતાનો પુત્ર (તેથી મીના માતા થાય)
-            "q13": "રોગ → ડોક્ટર → નિદાન → દવા → સાજા થવું",
-            "q15": "મામા",  // બાકી બધા સ્ત્રીલિંગ સંબંધો છે
-            "q16": "30",    // +1, +3, +5, +7, +9 => 21 + 9 = 30
-            "q17": "પિત્તળ", // પિત્તળ એ મિશ્રધાતુ છે, બાકી બધી મૂળ ધાતુઓ છે
-            "q18": "10",    // (90 - 35*2) / 2 = (90 - 70)/2 = 20/2 = 10 સસલાં
-            "q20": "C"      // ક્રમ: E > D > C > A > B (વચ્ચે C)
-        };
-
-        for (let qName in answerFixes) {
-            let box = document.querySelector(`[data-qname="${qName}"]`);
-            if (box) {
-                box.setAttribute('data-correct-ans', answerFixes[qName]);
-            }
-        }
-    });
-
     function checkScore() {
         let score = 0;
         let total = 20;
