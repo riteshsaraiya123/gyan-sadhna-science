@@ -3,256 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NMMS Science Quiz - Std 7 Chapters 1 to 3 - Ritesh Saraiya</title>
+    <title>NMMS વિભાગ-1 MAT મહત્વની 90 પ્રશ્નોની ક્વિઝ - Ritesh Saraiya</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f3f4; margin: 0; padding: 20px; }
-        .quiz-container { max-width: 750px; margin: 0 auto; background: #ffffff; padding: 25px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); border-top: 6px solid #16a085; }
-        h2 { color: #1a237e; text-align: center; margin-bottom: 20px; font-size: 22px; }
-        .question-box { margin-bottom: 20px; padding: 15px; background: #f9f9f9; border-radius: 8px; border-left: 4px solid #16a085; }
-        .question-title { font-weight: bold; color: #333; margin-bottom: 10px; font-size: 15.5px; }
-        .options label { display: block; margin-bottom: 8px; cursor: pointer; font-size: 14.5px; color: #444; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f3f4; margin: 0; padding: 15px; }
+        .quiz-container { max-width: 780px; margin: 0 auto; background: #ffffff; padding: 25px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); border-top: 6px solid #16a085; }
+        h2 { color: #1a237e; text-align: center; margin-bottom: 10px; font-size: 22px; }
+        .sub-bar { text-align: center; font-size: 14px; color: #16a085; font-weight: bold; margin-bottom: 15px; }
+        .sticky-status { position: sticky; top: 8px; z-index: 20; background: #e8f8f5; border: 1.5px solid #16a085; color: #0e6655; padding: 8px 14px; border-radius: 10px; font-weight: bold; font-size: 14px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); }
+        .question-box { margin-bottom: 18px; padding: 15px; background: #f9f9f9; border-radius: 8px; border-left: 4px solid #16a085; }
+        .paper-tag { display: inline-block; font-size: 11px; background: #e0f2f1; color: #00695c; padding: 2px 8px; border-radius: 12px; margin-bottom: 6px; font-weight: bold; }
+        .question-title { font-weight: bold; color: #222; margin-bottom: 10px; font-size: 15.5px; line-height: 1.5; }
+        .q-svg { margin: 8px 0 12px 0; text-align: center; }
+        .options label { display: block; margin-bottom: 8px; cursor: pointer; font-size: 14.5px; color: #333; padding: 4px 6px; border-radius: 5px; }
+        .options label:hover { background: #eef6f5; }
         .btn-submit { display: block; width: 100%; background: #16a085; color: white; padding: 14px; border: none; border-radius: 8px; font-size: 18px; font-weight: bold; cursor: pointer; margin-top: 20px; transition: 0.3s; }
         .btn-submit:hover { background: #117a65; }
-        #result-box { display: none; margin-top: 20px; padding: 15px; background: #e8f8f5; border: 2px solid #27ae60; border-radius: 8px; font-size: 16px; color: #0e6655; }
-        .summary-item { margin-top: 10px; padding: 8px; background: #fff; border-left: 3px solid #c0392b; font-size: 14px; }
-        .credit-box { background-color: #efebe9; border: 1px dashed #5d4037; padding: 10px; text-align: center; font-weight: bold; margin: 20px 0; border-radius: 4px; font-size: 14px; }
+        #result-box { display: none; margin-top: 20px; padding: 16px; background: #e8f8f5; border: 2px solid #27ae60; border-radius: 8px; font-size: 16px; color: #0e6655; }
+        .summary-item { margin-top: 10px; padding: 10px; background: #fff; border-left: 3px solid #c0392b; font-size: 14px; line-height: 1.5; }
+        .credit-box { background-color: #efebe9; border: 1px dashed #5d4037; padding: 10px; text-align: center; font-weight: bold; margin: 20px 0; border-radius: 4px; font-size: 14px; color: #4e342e; }
         .btn-back { display: block; text-align: center; margin-top: 15px; color: #2980b9; text-decoration: none; font-weight: bold; }
     </style>
 </head>
 <body>
 
 <div class="quiz-container">
-    <h2>🎯 NMMS પરીક્ષા - વિજ્ઞાન ક્વિઝ (ધોરણ ૭)<br><span style="font-size: 15px; color: #16a085;">પ્રકરણ ૧ (વનસ્પતિમાં પોષણ), પ્રકરણ ૨ (પ્રાણીઓમાં પોષણ) અને પ્રકરણ ૩ (ઉષ્મા)</span></h2>
+    <h2>🎯 NMMS પરીક્ષા - વિભાગ ૧ (MAT) મેગા ક્વિઝ (90 પ્રશ્નો)</h2>
+    <div class="sub-bar">NMMS 2026, 2023-24 અને 2022-23 ના બોર્ડ પેપરોમાંથી પસંદ કરેલા મહત્વપૂર્ણ પ્રશ્નો</div>
 
-    <form id="quizForm">
-        <!-- પ્રકરણ ૧: વનસ્પતિમાં પોષણ (પ્રશ્ન 1 થી 7) -->
-        
-        <!-- Q1 -->
-        <div class="question-box" data-qname="q1" data-correct-ans="પર્ણરંધ્ર (Stomata)">
-            <div class="question-title">1. વનસ્પતિના પર્ણમાં આવેલા નાના છિદ્રો કે જેના દ્વારા વાતાવરણમાંથી કાર્બન ડાયોક્સાઈડ લેવામાં આવે છે, તેને શું કહે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q1" value="હરિતદ્રવ્ય"> A) હરિતદ્રવ્ય</label>
-                <label><input type="radio" name="q1" value="પર્ણરંધ્ર (Stomata)"> B) પર્ણરંધ્ર (Stomata)</label>
-                <label><input type="radio" name="q1" value="પર્ણદંડ"> C) પર્ણદંડ</label>
-                <label><input type="radio" name="q1" value="મૂળરોમ"> D) મૂળરોમ</label>
-            </div>
-        </div>
+    <div class="sticky-status">
+        <span id="answeredCount">જવાબ આપેલ: 0 / 90</span>
+        <span>સમય: 90 મિનિટ | કુલ ગુણ: 90</span>
+    </div>
 
-        <!-- Q2 -->
-        <div class="question-box" data-qname="q2" data-correct-ans="અમરવેલ">
-            <div class="question-title">2. નીચેનામાંથી કઈ વનસ્પતિ 'પરોપજીવી' (Parasite) પોષણ પદ્ધતિ ધરાવે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q2" value="કળશપર્ણ"> A) કળશપર્ણ</label>
-                <label><input type="radio" name="q2" value="અમરવેલ"> B) અમરવેલ</label>
-                <label><input type="radio" name="q2" value="બિલાડીનો ટોપ"> C) બિલાડીનો ટોપ</label>
-                <label><input type="radio" name="q2" value="લીમડો"> D) લીમડો</label>
-            </div>
-        </div>
-
-        <!-- Q3 -->
-        <div class="question-box" data-qname="q3" data-correct-ans="કળશપર્ણ (Pitcher plant)">
-            <div class="question-title">3. નીચેનામાંથી કઈ વનસ્પતિ કીટકોને પકડીને તેનું પાચન કરે છે (કીટાહારી વનસ્પતિ છે)?</div>
-            <div class="options">
-                <label><input type="radio" name="q3" value="અમરવેલ"> A) અમરવેલ</label>
-                <label><input type="radio" name="q3" value="ગુલાબ"> B) ગુલાબ</label>
-                <label><input type="radio" name="q3" value="કળશપર્ણ (Pitcher plant)"> C) કળશપર્ણ (Pitcher plant)</label>
-                <label><input type="radio" name="q3" value="જાસૂદ"> D) જાસૂદ</label>
-            </div>
-        </div>
-
-        <!-- Q4 -->
-        <div class="question-box" data-qname="q4" data-correct-ans="સૂર્ય">
-            <div class="question-title">4. પૃથ્વી પરના તમામ સજીવો માટે ઊર્જાનો અદ્વિતીય અને મુખ્ય સ્ત્રોત કયો છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q4" value="સૂર્ય"> A) સૂર્ય</label>
-                <label><input type="radio" name="q4" value="ચંદ્ર"> B) ચંદ્ર</label>
-                <label><input type="radio" name="q4" value="પવન"> C) પવન</label>
-                <label><input type="radio" name="q4" value="પાણી"> D) પાણી</label>
-            </div>
-        </div>
-
-        <!-- Q5 -->
-        <div class="question-box" data-qname="q5" data-correct-ans="રાઈઝોબિયમ">
-            <div class="question-title">5. કઠોળ વર્ગની વનસ્પતિના મૂળમાં કયા બેક્ટેરિયા વસવાટ કરે છે જે વાતાવરણના નાઈટ્રોજનનું સ્થાપન કરે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q5" value="લેક્ટોબેસિલસ"> A) લેક્ટોબેસિલસ</label>
-                <label><input type="radio" name="q5" value="રાઈઝોબિયમ"> B) રાઈઝોબિયમ</label>
-                <label><input type="radio" name="q5" value="અમીબા"> C) અમીબા</label>
-                <label><input type="radio" name="q5" value="પેરામીશિયમ"> D) પેરામીશિયમ</label>
-            </div>
-        </div>
-
-        <!-- Q6 -->
-        <div class="question-box" data-qname="q6" data-correct-ans="લીલ અને ફૂગ">
-            <div class="question-title">6. 'લાઈકેન' (Lichen) માં કયા બે સજીવો વચ્ચે સહજીવન (Symbiosis) જોવા મળે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q6" value="લીલ અને ફૂગ"> A) લીલ અને ફૂગ</label>
-                <label><input type="radio" name="q6" value="બેક્ટેરિયા અને વાયરસ"> B) બેક્ટેરિયા અને વાયરસ</label>
-                <label><input type="radio" name="q6" value="અમીબા અને લીલ"> C) અમીબા અને લીલ</label>
-                <label><input type="radio" name="q6" value="ફૂગ અને બેક્ટેરિયા"> D) ફૂગ અને બેક્ટેરિયા</label>
-            </div>
-        </div>
-
-        <!-- Q7 -->
-        <div class="question-box" data-qname="q7" data-correct-ans="કાર્બોદિત (સ્ટાર્ચ) અને ઓક્સિજન">
-            <div class="question-title">7. પ્રકાશસંશ્લેષણની ક્રિયા દરમિયાન વનસ્પતિ કયા બે મુખ્ય પદાર્થો ઉત્પન્ન કરે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q7" value="પ્રોટીન અને નાઈટ્રોજન"> A) પ્રોટીન અને નાઈટ્રોજન</label>
-                <label><input type="radio" name="q7" value="કાર્બોદિત (સ્ટાર્ચ) અને ઓક્સિજન"> B) કાર્બોદિત (સ્ટાર્ચ) અને ઓક્સિજન</label>
-                <label><input type="radio" name="q7" value="ચરબી અને કાર્બન ડાયોક્સાઈડ"> C) ચરબી અને કાર્બન ડાયોક્સાઈડ</label>
-                <label><input type="radio" name="q7" value="વિટામિન અને પાણી"> D) વિટામિન અને પાણી</label>
-            </div>
-        </div>
-
-        <!-- પ્રકરણ ૨: પ્રાણીઓમાં પોષણ (પ્રશ્ન 8 થી 14) -->
-
-        <!-- Q8 -->
-        <div class="question-box" data-qname="q8" data-correct-ans="નાનું આંતરડું">
-            <div class="question-title">8. મનુષ્યના પાચનતંત્રના કયા અંગમાં ખોરાકનું સંપૂર્ણ પાચન અને શોષણ થાય છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q8" value="જઠર"> A) જઠર</label>
-                <label><input type="radio" name="q8" value="મોટું આંતરડું"> B) મોટું આંતરડું</label>
-                <label><input type="radio" name="q8" value="નાનું આંતરડું"> C) નાનું આંતરડું</label>
-                <label><input type="radio" name="q8" value="અન્નનળી"> D) અન્નનળી</label>
-            </div>
-        </div>
-
-        <!-- Q9 -->
-        <div class="question-box" data-qname="q9" data-correct-ans="યકૃત (Liver)">
-            <div class="question-title">9. માનવ શરીરની સૌથી મોટી ગ્રંથિ કઈ છે જે પિત્તરસનો સ્ત્રાવ કરે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q9" value="સ્વાદુપિંડ"> A) સ્વાદુપિંડ</label>
-                <label><input type="radio" name="q9" value="લાળગ્રંથિ"> B) લાળગ્રંથિ</label>
-                <label><input type="radio" name="q9" value="યકૃત (Liver)"> C) યકૃત (Liver)</label>
-                <label><input type="radio" name="q9" value="જઠરગ્રંથિ"> D) જઠરગ્રંથિ</label>
-            </div>
-        </div>
-
-        <!-- Q10 -->
-        <div class="question-box" data-qname="q10" data-correct-ans="મોટું આંતરડું">
-            <div class="question-title">10. અપાચિત ખોરાકમાંથી પાણી અને કેટલાક ક્ષારોનું શોષણ મુખ્યત્વે કયા અંગમાં થાય છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q10" value="જઠર"> A) જઠર</label>
-                <label><input type="radio" name="q10" value="નાનું આંતરડું"> B) નાનું આંતરડું</label>
-                <label><input type="radio" name="q10" value="મોટું આંતરડું"> C) મોટું આંતરડું</label>
-                <label><input type="radio" name="q10" value="મળાશય"> D) મળાશય</label>
-            </div>
-        </div>
-
-        <!-- Q11 -->
-        <div class="question-box" data-qname="q11" data-correct-ans="ચરબી">
-            <div class="question-title">11. પિત્તરસ (Bile juice) ખોરાકના કયા ઘટકના પાચનમાં મહત્વનો ભાગ ભજવે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q11" value="કાર્બોદિત"> A) કાર્બોદિત</label>
-                <label><input type="radio" name="q11" value="પ્રોટીન"> B) પ્રોટીન</label>
-                <label><input type="radio" name="q11" value="ચરબી"> C) ચરબી</label>
-                <label><input type="radio" name="q11" value="વિટામિન"> D) વિટામિન</label>
-            </div>
-        </div>
-
-        <!-- Q12 -->
-        <div class="question-box" data-qname="q12" data-correct-ans="ખોટા પગ (Pseudopodia)">
-            <div class="question-title">12. એકકોષી સજીવ અમીબા શેના દ્વારા ખોરાક પકડે છે અને હલનચલન કરે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q12" value="પક્ષ્મો"> A) પક્ષ્મો</label>
-                <label><input type="radio" name="q12" value="ખોટા પગ (Pseudopodia)"> B) ખોટા પગ (Pseudopodia)</label>
-                <label><input type="radio" name="q12" value="સૂત્રાંગો"> C) સૂત્રાંગો</label>
-                <label><input type="radio" name="q12" value="કશા"> D) કશા</label>
-            </div>
-        </div>
-
-        <!-- Q13 -->
-        <div class="question-box" data-qname="q13" data-correct-ans="રસાંકુરો (Villi)">
-            <div class="question-title">13. નાના આંતરડાની અંદરની દીવાલમાં આવેલા હજારો આંગળીઓ જેવા નાના પ્રવર્ધો કે જે પાચિત ખોરાકનું શોષણ કરે છે, તેને શું કહે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q13" value="શ્લેષ્મ"> A) શ્લેષ્મ</label>
-                <label><input type="radio" name="q13" value="રસાંકુરો (Villi)"> B) રસાંકુરો (Villi)</label>
-                <label><input type="radio" name="q13" value="અન્નધાની"> C) અન્નધાની</label>
-                <label><input type="radio" name="q13" value="પિત્તાશય"> D) પિત્તાશય</label>
-            </div>
-        </div>
-
-        <!-- Q14 -->
-        <div class="question-box" data-qname="q14" data-correct-ans="સેલ્યુલોઝ">
-            <div class="question-title">14. ઘાસ ખાનારા પ્રાણીઓ (જેમ કે ગાય, ભેંસ) ઘાસમાં રહેલા કયા કાર્બોદિતનું પાચન કરી શકે છે, જે મનુષ્ય કરી શકતો નથી?</div>
-            <div class="options">
-                <label><input type="radio" name="q14" value="સ્ટાર્ચ"> A) સ્ટાર્ચ</label>
-                <label><input type="radio" name="q14" value="ગ્લુકોઝ"> B) ગ્લુકોઝ</label>
-                <label><input type="radio" name="q14" value="સેલ્યુલોઝ"> C) સેલ્યુલોઝ</label>
-                <label><input type="radio" name="q14" value="સુક્રોઝ"> D) સુક્રોઝ</label>
-            </div>
-        </div>
-
-        <!-- પ્રકરણ ૩: ઉષ્મા (પ્રશ્ન 15 થી 20) -->
-
-        <!-- Q15 -->
-        <div class="question-box" data-qname="q15" data-correct-ans="37 °C">
-            <div class="question-title">15. તંદુરસ્ત મનુષ્યના શરીરનું સામાન્ય તાપમાન સેલ્સિયસ માપક્રમમાં કેટલું હોય છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q15" value="35 °C"> A) 35 °C</label>
-                <label><input type="radio" name="q15" value="37 °C"> B) 37 °C</label>
-                <label><input type="radio" name="q15" value="42 °C"> C) 42 °C</label>
-                <label><input type="radio" name="q15" value="98.6 °C"> D) 98.6 °C</label>
-            </div>
-        </div>
-
-        <!-- Q16 -->
-        <div class="question-box" data-qname="q16" data-correct-ans="35 °C થી 42 °C">
-            <div class="question-title">16. ક્લિનિકલ થર્મોમીટર (તબીબી થર્મોમીટર) વડે કેટલા ગાળા સુધીનું તાપમાન માપી શકાય છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q16" value="-10 °C થી 110 °C"> A) -10 °C થી 110 °C</label>
-                <label><input type="radio" name="q16" value="0 °C થી 100 °C"> B) 0 °C થી 100 °C</label>
-                <label><input type="radio" name="q16" value="35 °C થી 42 °C"> C) 35 °C થી 42 °C</label>
-                <label><input type="radio" name="q16" value="20 °C થી 50 °C"> D) 20 °C થી 50 °C</label>
-            </div>
-        </div>
-
-        <!-- Q17 -->
-        <div class="question-box" data-qname="q17" data-correct-ans="ઉષ્માવહન (Conduction)">
-            <div class="question-title">17. સ્ટીલની ચમચીનો એક છેડો ગરમ પાણીમાં ડૂબાડતા તેનો બીજો છેડો પણ ગરમ થઈ જાય છે. ઉષ્માના પ્રસરણની આ રીતને શું કહે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q17" value="ઉષ્માવહન (Conduction)"> A) ઉષ્માવહન (Conduction)</label>
-                <label><input type="radio" name="q17" value="ઉષ્માનયન (Convection)"> B) ઉષ્માનયન (Convection)</label>
-                <label><input type="radio" name="q17" value="ઉષ્માવિકિરણ (Radiation)"> C) ઉષ્માવિકિરણ (Radiation)</label>
-                <label><input type="radio" name="q17" value="બાષ્પીભવન"> D) બાષ્પીભવન</label>
-            </div>
-        </div>
-
-        <!-- Q18 -->
-        <div class="question-box" data-qname="q18" data-correct-ans="ઉષ્માવિકિરણ (Radiation)">
-            <div class="question-title">18. સૂર્યમાંથી ઉષ્મા (ગરમી) કઈ પ્રક્રિયા દ્વારા પૃથ્વી સુધી પહોંચે છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q18" value="ઉષ્માવહન"> A) ઉષ્માવહન</label>
-                <label><input type="radio" name="q18" value="ઉષ્માનયન"> B) ઉષ્માનયન</label>
-                <label><input type="radio" name="q18" value="ઉષ્માવિકિરણ (Radiation)"> C) ઉષ્માવિકિરણ (Radiation)</label>
-                <label><input type="radio" name="q18" value="પરાવર્તન"> D) પરાવર્તન</label>
-            </div>
-        </div>
-
-        <!-- Q19 -->
-        <div class="question-box" data-qname="q19" data-correct-ans="લાઈક/ખાંચ (Kink) પારાને નીચે ઊતરતો અટકાવે છે">
-            <div class="question-title">19. ક્લિનિકલ થર્મોમીટરને મોંમાંથી બહાર કાઢ્યા પછી પણ તેમાં પારાનું સ્તર તરત નીચે કેમ ઊતરી જતું નથી?</div>
-            <div class="options">
-                <label><input type="radio" name="q19" value="તેમાં પાણી ભરેલું હોય છે"> A) તેમાં પાણી ભરેલું હોય છે</label>
-                <label><input type="radio" name="q19" value="લાઈક/ખાંચ (Kink) પારાને નીચે ઊતરતો અટકાવે છે"> B) તેમાં રહેલી ખાંચ (Kink) પારાને નીચે ઊતરતો અટકાવે છે</label>
-                <label><input type="radio" name="q19" value="તે પ્લાસ્ટિકનું બનેલું હોય છે"> C) તે પ્લાસ્ટિકનું બનેલું હોય છે</label>
-                <label><input type="radio" name="q19" value="પારો જામી જાય છે"> D) પારો જામી જાય છે</label>
-            </div>
-        </div>
-
-        <!-- Q20 -->
-        <div class="question-box" data-qname="q20" data-correct-ans="પ્લાસ્ટિક">
-            <div class="question-title">20. નીચેનામાંથી કયો પદાર્થ ઉષ્માનો 'અવાહક' (મંદવાહક) છે?</div>
-            <div class="options">
-                <label><input type="radio" name="q20" value="તાંબુ"> A) તાંબુ</label>
-                <label><input type="radio" name="q20" value="એલ્યુમિનિયમ"> B) એલ્યુમિનિયમ</label>
-                <label><input type="radio" name="q20" value="લોખંડ"> C) લોખંડ</label>
-                <label><input type="radio" name="q20" value="પ્લાસ્ટિક"> D) પ્લાસ્ટિક</label>
-            </div>
-        </div>
-
-        <button type="button" class="btn-submit" onclick="checkScore()">પરિણામ તપાસો (Submit Quiz)</button>
-    </form>
+    <form id="quizForm"></form>
+    <button type="button" class="btn-submit" onclick="checkScore()">પરિણામ તપાસો (Submit Quiz)</button>
 
     <div id="result-box"></div>
 
@@ -264,46 +48,179 @@
 </div>
 
 <script>
-    function checkScore() {
-        let score = 0;
-        let total = 20;
-        let incorrectSummary = "";
-        
-        let boxes = document.querySelectorAll('.question-box');
-        
-        boxes.forEach((box, index) => {
-            let qNum = index + 1;
-            let correctAns = box.getAttribute('data-correct-ans').trim();
-            let selectedInput = box.querySelector('input[type="radio"]:checked');
-            
-            let titleText = box.querySelector('.question-title').innerText;
+const SVG_2026_Q7 = `<svg width="290" height="82" viewBox="0 0 290 82"><g stroke="#1e293b" stroke-width="1.5" fill="#fff"><line x1="20" y1="20" x2="20" y2="62"/><line x1="75" y1="20" x2="75" y2="62"/><line x1="20" y1="41" x2="75" y2="41"/><circle cx="20" cy="15" r="11"/><circle cx="20" cy="67" r="11"/><circle cx="75" cy="15" r="11"/><circle cx="75" cy="67" r="11"/><circle cx="47.5" cy="41" r="12"/><line x1="115" y1="20" x2="115" y2="62"/><line x1="170" y1="20" x2="170" y2="62"/><line x1="115" y1="41" x2="170" y2="41"/><circle cx="115" cy="15" r="11"/><circle cx="115" cy="67" r="11"/><circle cx="170" cy="15" r="11"/><circle cx="170" cy="67" r="11"/><circle cx="142.5" cy="41" r="12"/><line x1="210" y1="20" x2="210" y2="62"/><line x1="265" y1="20" x2="265" y2="62"/><line x1="210" y1="41" x2="265" y2="41"/><circle cx="210" cy="15" r="11"/><circle cx="210" cy="67" r="11"/><circle cx="265" cy="15" r="11"/><circle cx="265" cy="67" r="11"/><circle cx="237.5" cy="41" r="12"/></g><g font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a"><text x="20" y="19">6</text><text x="20" y="71">2</text><text x="75" y="19">4</text><text x="75" y="71">4</text><text x="47.5" y="45">64</text><text x="115" y="19">3</text><text x="115" y="71">9</text><text x="170" y="19">5</text><text x="170" y="71">3</text><text x="142.5" y="45">96</text><text x="210" y="19">3</text><text x="210" y="71">7</text><text x="265" y="19">8</text><text x="265" y="71">4</text><text x="237.5" y="45">?</text></g></svg>`;
+const SVG_2026_Q10 = `<svg width="210" height="62" viewBox="0 0 210 62"><g stroke="#1e293b" stroke-width="1.5" fill="#fff"><rect x="5" y="6" width="85" height="50"/><line x1="5" y1="31" x2="90" y2="31"/><line x1="47.5" y1="31" x2="47.5" y2="56"/><rect x="118" y="6" width="85" height="50"/><line x1="118" y1="31" x2="203" y2="31"/><line x1="160.5" y1="31" x2="160.5" y2="56"/></g><g font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a"><text x="47.5" y="23">41</text><text x="26" y="48">4</text><text x="69" y="48">5</text><text x="160.5" y="23">?</text><text x="139" y="48">7</text><text x="182" y="48">6</text></g></svg>`;
+const SVG_2026_Q23 = `<svg width="110" height="110" viewBox="0 0 100 100"><g stroke="#1e293b" stroke-width="1.5" fill="#fff"><rect x="10" y="10" width="80" height="80"/><line x1="30" y1="10" x2="30" y2="90"/><line x1="50" y1="10" x2="50" y2="90"/><line x1="70" y1="10" x2="70" y2="90"/><line x1="10" y1="30" x2="90" y2="30"/><line x1="10" y1="50" x2="90" y2="50"/><line x1="10" y1="70" x2="90" y2="70"/></g></svg>`;
+const SVG_2026_Q52 = `<svg width="115" height="115" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="#fff" stroke="#1e293b" stroke-width="1.5"/><line x1="60" y1="8" x2="60" y2="112" stroke="#1e293b" stroke-width="1.5"/><line x1="8" y1="60" x2="112" y2="60" stroke="#1e293b" stroke-width="1.5"/><line x1="23" y1="23" x2="97" y2="97" stroke="#1e293b" stroke-width="1.5"/><line x1="97" y1="23" x2="23" y2="97" stroke="#1e293b" stroke-width="1.5"/><g font-size="12" font-weight="bold" text-anchor="middle" fill="#0f172a"><text x="45" y="26">8</text><text x="75" y="26">15</text><text x="95" y="48">9</text><text x="95" y="79">11</text><text x="74" y="100">?</text><text x="45" y="100">7</text><text x="25" y="79">4</text><text x="25" y="48">5</text></g></svg>`;
+const SVG_2026_Q81 = `<svg width="260" height="75" viewBox="0 0 260 75"><g stroke="#1e293b" stroke-width="1.5" fill="#fff"><polygon points="45,14 15,62 75,62"/><polygon points="130,14 100,62 160,62"/><polygon points="215,14 185,62 245,62"/></g><g font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a"><text x="45" y="11">1</text><text x="10" y="68">2</text><text x="80" y="68">3</text><text x="45" y="48">36</text><text x="130" y="11">4</text><text x="95" y="68">5</text><text x="165" y="68">6</text><text x="130" y="48">225</text><text x="215" y="11">7</text><text x="180" y="68">8</text><text x="250" y="68">9</text><text x="215" y="48">?</text></g></svg>`;
+const SVG_2022_Q75 = `<svg width="160" height="70" viewBox="0 0 160 70"><g stroke="#1e293b" stroke-width="1.5" fill="#fff"><rect x="10" y="10" width="140" height="50"/><line x1="10" y1="35" x2="150" y2="35"/><line x1="38" y1="10" x2="38" y2="60"/><line x1="66" y1="10" x2="66" y2="60"/><line x1="94" y1="10" x2="94" y2="60"/><line x1="122" y1="10" x2="122" y2="60"/></g></svg>`;
+const SVG_2023_Q7 = `<svg width="260" height="78" viewBox="0 0 260 78"><g stroke="#1e293b" stroke-width="1.5" fill="#fff"><circle cx="42" cy="39" r="32"/><line x1="42" y1="7" x2="42" y2="39"/><line x1="42" y1="39" x2="14" y2="55"/><line x1="42" y1="39" x2="70" y2="55"/><circle cx="130" cy="39" r="32"/><line x1="130" y1="7" x2="130" y2="39"/><line x1="130" y1="39" x2="102" y2="55"/><line x1="130" y1="39" x2="158" y2="55"/><circle cx="218" cy="39" r="32"/><line x1="218" y1="7" x2="218" y2="39"/><line x1="218" y1="39" x2="190" y2="55"/><line x1="218" y1="39" x2="246" y2="55"/></g><g font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a"><text x="27" y="34">69</text><text x="57" y="34">12</text><text x="42" y="62">9</text><text x="115" y="34">42</text><text x="145" y="34">12</text><text x="130" y="62">6</text><text x="203" y="34">19</text><text x="233" y="34">8</text><text x="218" y="62">?</text></g></svg>`;
+const SVG_2023_Q9 = `<svg width="260" height="82" viewBox="0 0 260 82"><g stroke="#1e293b" stroke-width="1.3" fill="#fff"><rect x="33" y="4" width="22" height="16"/><rect x="33" y="60" width="22" height="16"/><rect x="4" y="32" width="22" height="16"/><rect x="62" y="32" width="22" height="16"/><rect x="33" y="32" width="22" height="16"/><line x1="44" y1="20" x2="44" y2="32"/><line x1="44" y1="48" x2="44" y2="60"/><line x1="26" y1="40" x2="33" y2="40"/><line x1="55" y1="40" x2="62" y2="40"/><rect x="121" y="4" width="22" height="16"/><rect x="121" y="60" width="22" height="16"/><rect x="92" y="32" width="22" height="16"/><rect x="150" y="32" width="22" height="16"/><rect x="121" y="32" width="22" height="16"/><line x1="132" y1="20" x2="132" y2="32"/><line x1="132" y1="48" x2="132" y2="60"/><line x1="114" y1="40" x2="121" y2="40"/><line x1="143" y1="40" x2="150" y2="40"/><rect x="209" y="4" width="22" height="16"/><rect x="209" y="60" width="22" height="16"/><rect x="180" y="32" width="22" height="16"/><rect x="238" y="32" width="22" height="16"/><rect x="209" y="32" width="22" height="16"/><line x1="220" y1="20" x2="220" y2="32"/><line x1="220" y1="48" x2="220" y2="60"/><line x1="202" y1="40" x2="209" y2="40"/><line x1="231" y1="40" x2="238" y2="40"/></g><g font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a"><text x="44" y="16">3</text><text x="44" y="72">6</text><text x="15" y="44">2</text><text x="73" y="44">9</text><text x="44" y="44">81</text><text x="132" y="16">7</text><text x="132" y="72">4</text><text x="103" y="44">2</text><text x="161" y="44">14</text><text x="132" y="44">82</text><text x="220" y="16">8</text><text x="220" y="72">9</text><text x="191" y="44">6</text><text x="249" y="44">12</text><text x="220" y="44">?</text></g></svg>`;
+const SVG_2023_VENN = `<svg width="220" height="125" viewBox="0 0 220 125"><g fill="none" stroke="#1e293b" stroke-width="1.5"><polygon points="65,12 18,92 112,92"/><circle cx="105" cy="56" r="34"/><rect x="52" y="54" width="118" height="58"/></g><g font-size="12" font-weight="bold" fill="#0f172a"><text x="58" y="48">S</text><text x="80" y="50">P</text><text x="106" y="44">D</text><text x="61" y="78">Q</text><text x="86" y="78">A</text><text x="112" y="78">R</text><text x="105" y="104">M</text></g></svg>`;
 
-            if (selectedInput) {
-                let userAns = selectedInput.value.trim();
-                if (userAns === correctAns) {
-                    score++;
-                } else {
-                    incorrectSummary += `<div class="summary-item"><strong>પ્રશ્ન ${qNum}:</strong> ${titleText}<br>❌ તમારો જવાબ: ${userAns}<br>✅ <b>સાચો જવાબ:</b> ${correctAns}</div>`;
-                }
-            } else {
-                incorrectSummary += `<div class="summary-item"><strong>પ્રશ્ન ${qNum}:</strong> ${titleText}<br>❌ તમે જવાબ આપ્યો નથી.<br>✅ <b>સાચો જવાબ:</b> ${correctAns}</div>`;
-            }
-        });
+const QUESTIONS = [
+  // ===== NMMS 2026 (1 થી 30) =====
+  {p:"NMMS 2026", q:"NSG : રાષ્ટ્રીય સુરક્ષા :: NDRF : ..............", o:["મનોરંજન","આપત્તિ વ્યવસ્થાપન","અન્ન ઉત્પાદન","માહિતી સંચાર"], a:1, e:"NDRF (National Disaster Response Force) આપત્તિ વ્યવસ્થાપન માટે કાર્ય કરે છે."},
+  {p:"NMMS 2026", q:"Three : Triangle :: Six : ..............", o:["Pentagon","Heptagon","Tetragon","Hexagon"], a:3, e:"ત્રણ બાજુવાળો બહુકોણ Triangle, છ બાજુવાળો બહુકોણ Hexagon."},
+  {p:"NMMS 2026", q:"આજે સોમવાર છે તો બરોબર 40 દિવસ પછી .............. વાર હશે ?", o:["શનિ","મંગળ","ગુરુ","શુક્ર"], a:0, e:"40 ÷ 7 કરતાં શેષ 5 વધે; સોમવાર + 5 દિવસ = શનિવાર."},
+  {p:"NMMS 2026", q:"AQI means -", o:["Air Quality Information","Air Quality Index","Arm Quality Information","Air Quantity Index"], a:1, e:"AQI નું પૂરું નામ Air Quality Index છે."},
+  {p:"NMMS 2026", q:"7, 13, 25, 49, 97, ..........?..........", o:["173","210","193","197"], a:2, e:"દરેક પદ × 2 - 1 (અથવા તફાવત +6, +12, +24, +48, +96): 97 + 96 = 193."},
+  {p:"NMMS 2026", q:"આપેલ આકૃતિમાં પ્રશ્નાર્થ ચિહ્નની જગ્યાએ કઈ સંખ્યા આવશે?", svg:SVG_2026_Q7, o:["110","140","124","120"], a:3, e:"(6+2)×(4+4)=64; (3+9)×(5+3)=96; માટે (3+7)×(8+4) = 10×12 = 120."},
+  {p:"NMMS 2026", q:"બાળકોની એક લાઈનમાં લવ ડાબી બાજુથી 9માં સ્થાને છે, જ્યારે કુશ જમણી બાજુથી 16માં સ્થાને છે. જો બંનેના સ્થાનની અદલા-બદલી કરવામાં આવે તો લવનું સ્થાન ડાબી બાજુથી 25મું થઈ જાય છે. તો લાઈનમાં કુલ કેટલાં બાળકો હશે?", o:["26","41","15","40"], a:3, e:"અદલા-બદલી પછી લવનું સ્થાન ડાબેથી 25 અને જમણેથી 16 છે: 25 + 16 - 1 = 40."},
+  {p:"NMMS 2026", q:"તમે એક બેન્ચની સામે ઊભા છો. જય, વિજય, અજય અને સુજય તે બેન્ચ પર બેઠા છે. અજય સુજય પાસ-પાસે બેઠા છે. વિજય જય કે અજયની બાજુમાં નથી. જય બેન્ચના જમણા છેડે બેઠો છે. તો ચારેયનો બેન્ચ પર બેસવાનો ક્રમ જણાવો.", o:["જય - વિજય - અજય - સુજય","જય - સુજય - વિજય - અજય","જય - અજય - વિજય - સુજય","જય - અજય - સુજય - વિજય"], a:3, e:"ફક્ત વિકલ્પ D માં જ અજય-સુજય સાથે છે અને વિજય જય કે અજયની બાજુમાં નથી."},
+  {p:"NMMS 2026", q:"આપેલ આકૃતિમાં પ્રશ્નાર્થ (?) ના સ્થાને કઈ સંખ્યા આવશે?", svg:SVG_2026_Q10, o:["61","75","85","82"], a:2, e:"4² + 5² = 16 + 25 = 41; માટે 7² + 6² = 49 + 36 = 85."},
+  {p:"NMMS 2026", q:"જો '+' ને બદલે '–', '–' ને બદલે '×', '×' ને બદલે '÷', '÷' ને બદલે '+' ગણતાં શું જવાબ આવે?  89 ÷ 121 × 11 + 14 – 7", o:["2","14","36","32"], a:0, e:"89 + 121 ÷ 11 - 14 × 7 = 89 + 11 - 98 = 2."},
+  {p:"NMMS 2026", q:"જો A નો અર્થ –, B નો અર્થ ÷, C નો અર્થ +, D નો અર્થ × તો 15B3C24A12D2 = ?", o:["3","5","7","9"], a:1, e:"15 ÷ 3 + 24 - 12 × 2 = 5 + 24 - 24 = 5."},
+  {p:"NMMS 2026", q:"જો ZEBRA ને સાંકેતિક ભાષામાં 2652181 લખી શકાય તો LION ને કેવી રીતે લખી શકાય?", o:["1291514","2652181","1814215","1526129"], a:0, e:"અક્ષરનો અંગ્રેજી ક્રમ: L=12, I=9, O=15, N=14 ⇒ 1291514."},
+  {p:"NMMS 2026", q:"નીચે આપેલ ક્રમિક સંબંધને પૂર્ણ કરવા કયો વિકલ્પ પ્રશ્નાર્થની જગ્યાએ મુકાશે?  ABD : CBA :: QRT : ?", o:["SRQ","BSC","DWO","OSQ"], a:0, e:"A, B, (C), D ના ઊલટા ક્રમમાં CBA; તેમ Q, R, (S), T ના ઊલટા ક્રમમાં SRQ."},
+  {p:"NMMS 2026", q:"જો CONGRATULATION ને સાંકેતિક ભાષામાં NOITALUTARGNOC લખાય તો THANKYOU ને શું લખાય?", o:["UOYNKAHT","UOYKNAHT","YOUKNAHT","UOYKNHAT"], a:1, e:"શબ્દને ઊલટા ક્રમમાં લખતાં THANKYOU નું UOYKNAHT બને."},
+  {p:"NMMS 2026", q:"જો A નો અર્થ ÷, B નો અર્થ ×, C નો અર્થ + અને D નો અર્થ – કરવામાં આવે તો 44A11B7D5C9 ની કિંમત કેટલી થાય?", o:["40","36","30","32"], a:3, e:"44 ÷ 11 × 7 - 5 + 9 = 4 × 7 - 5 + 9 = 28 - 5 + 9 = 32."},
+  {p:"NMMS 2026", q:"તાર્કિક રીતે ક્રમસર ગોઠવો: (a) વ્યાજ (b) મુદ્દલ (c) મુદત (d) વ્યાજ મુદ્દલ (e) વ્યાજ દર", o:["(b), (e), (c), (a), (d)","(b), (e), (a), (c), (d)","(e), (d), (a), (b), (c)","(b), (c), (e), (a), (d)"], a:0, e:"મુદ્દલ (b), વ્યાજ દર (e), મુદત (c) પરથી વ્યાજ (a) અને અંતે વ્યાજ મુદ્દલ (d) મળે."},
+  {p:"NMMS 2026", q:"નીચેના કાળને યોગ્ય ક્રમમાં ગોઠવો: (1) પરમાણુકાળ (2) ધાતુકાળ (3) પાષાણકાળ (4) મિશ્રધાતુકાળ (5) આધુનિકકાળ", o:["1, 3, 4, 2, 5","3, 2, 4, 5, 1","3, 2, 4, 1, 5","1, 3, 4, 2, 5"], a:1, e:"પાષાણકાળ(3) → ધાતુકાળ(2) → મિશ્રધાતુકાળ(4) → આધુનિકકાળ(5) → પરમાણુકાળ(1)."},
+  {p:"NMMS 2026", q:"કદ મુજબ ચડતા ક્રમમાં ગોઠવો: (1) આકાશગંગા (2) ચંદ્ર (3) તારા (4) સૂર્ય (5) પૃથ્વી", o:["1, 4, 3, 2, 5","2, 3, 4, 5, 1","2, 5, 4, 3, 1","4, 3, 2, 5, 1"], a:2, e:"ચંદ્ર(2) < પૃથ્વી(5) < સૂર્ય(4) < તારા(3) < આકાશગંગા(1)."},
+  {p:"NMMS 2026", q:"મૂળાક્ષરક્રમ પ્રમાણે ગોઠવો: (1) DISSIDENT (2) DISSOLVE (3) DISSENT (4) DISSOLUTE (5) DISSOLUTION", o:["3, 1, 4, 5, 2","3, 2, 1, 4, 5","3, 1, 4, 2, 5","3, 2, 4, 5, 1"], a:0, e:"DISSENT(3) → DISSIDENT(1) → DISSOLUTE(4) → DISSOLUTION(5) → DISSOLVE(2)."},
+  {p:"NMMS 2026", q:"આપેલ 4×4 ચોરસની આકૃતિમાં વધુમાં વધુ કેટલા ચોરસ છે?", svg:SVG_2026_Q23, o:["30","25","20","32"], a:0, e:"1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30 ચોરસ."},
+  {p:"NMMS 2026", q:"એક રેલગાડી અમદાવાદથી પશ્ચિમ દિશામાં 120 km અંતર કાપી ત્યાંથી દક્ષિણ બાજુ 30 km અંતર કાપે છે. ત્યાંથી પૂર્વ દિશામાં 120 km અંતર કાપી દક્ષિણ બાજુ ચાલવા લાગે છે, તો તે અમદાવાદથી કઈ દિશામાં હશે?", o:["ઉત્તર","પૂર્વ","દક્ષિણ","પશ્ચિમ"], a:2, e:"120 km પશ્ચિમ અને 120 km પૂર્વ ચાલતાં તે ફરી દક્ષિણ રેખા પર આવી જાય છે, માટે દક્ષિણ દિશામાં."},
+  {p:"NMMS 2026", q:"એક વિદ્યાર્થી તેની ઘડિયાળ એવી રીતે ગોઠવે છે કે 8:00 વાગ્યે મિનીટ કાંટો ઉત્તર દિશા તરફ રહે. તો 10:30 વાગ્યે કલાક કાંટો કઈ દિશા તરફ રહે?", o:["ઈશાન","અગ્નિ","નૈઋત્ય","વાયવ્ય"], a:3, e:"10:30 વાગ્યે કલાક કાંટો 10 અને 11 વચ્ચે એટલે ઉત્તર-પશ્ચિમ (વાયવ્ય) દિશામાં હોય."},
+  {p:"NMMS 2026", q:"100 મીટર લાંબી ટ્રેન, 150 મીટર લાંબા પ્લેટફોર્મની બરાબર મધ્યમાં ઊભી છે. પ્લેટફોર્મની બહાર નીકળતાં પહેલાં ટ્રેને ઓછામાં ઓછું કેટલું અંતર કાપવું પડે?", o:["100 મીટર","125 મીટર","150 મીટર","175 મીટર"], a:1, e:"ટ્રેનનો છેડો પ્લેટફોર્મના મધ્યથી 50 મીટર પાછળ અને આગળ 75 મીટર પ્લેટફોર્મ બાકી હોવાથી 75 + 50 = 125 મીટર."},
+  {p:"NMMS 2026", q:"એક છોકરાની ઓળખ આપતાં છોકરીએ કહ્યું 'તે મારા કાકાના પિતાની પુત્રીનો પુત્ર છે.' છોકરાનો છોકરી સાથે શો સંબંધ હશે?", o:["ભત્રીજો","કાકા","જમાઈ","ફોઈનો દીકરો"], a:3, e:"કાકાના પિતા = દાદા, દાદાની પુત્રી = ફોઈ, અને તેમનો પુત્ર = ફોઈનો દીકરો."},
+  {p:"NMMS 2026", q:"જો કોઈ મહિનાની 23 મી તારીખના આગળના દિવસે શનિવાર હોય તો 1 તારીખે કયો વાર આવશે?", o:["બુધવાર","ગુરૂવાર","શુક્રવાર","શનિવાર"], a:3, e:"22 તારીખે શનિવાર છે; 22 - 21 = 1 તારીખે પણ શનિવાર જ હોય."},
+  {p:"NMMS 2026", q:"ત્રણ વિદ્યાર્થીઓની ઉંમર ત્રણ ક્રમિક સંખ્યાઓ છે. જો તેમની ઉંમરનો સરવાળો 51 વર્ષ હોય તો તે ત્રણેયની ઉંમર શોધો.", o:["15 વર્ષ, 16 વર્ષ, 17 વર્ષ","16 વર્ષ, 17 વર્ષ, 18 વર્ષ","17 વર્ષ, 18 વર્ષ, 19 વર્ષ","ત્રણેયની ઉંમર 17 વર્ષ"], a:1, e:"51 ÷ 3 = 17 (મધ્યમ ઉંમર), માટે 16, 17 અને 18 વર્ષ."},
+  {p:"NMMS 2026", q:"આપેલ વર્તુળમાં પ્રશ્નાર્થ (?) ની જગ્યાએ કઈ સંખ્યા આવશે?", svg:SVG_2026_Q52, o:["21","17","19","23"], a:1, e:"સામેના અંકોનો સંબંધ (×2 + 1): 4→9, 5→11, 7→15, માટે 8×2+1 = 17."},
+  {p:"NMMS 2026", q:"આજે મંગળવાર છે. તો હવે પછીના 135માં દિવસે કયો વાર આવશે?", o:["સોમવાર","મંગળવાર","બુધવાર","ગુરુવાર"], a:3, e:"135 ÷ 7 કરતાં શેષ 2 વધે; મંગળવાર + 2 દિવસ = ગુરુવાર."},
+  {p:"NMMS 2026", q:"ત્રિકોણમાં પ્રશ્નાર્થ (?) ની જગ્યાએ કઈ સંખ્યા આવશે?", svg:SVG_2026_Q81, o:["525","576","550","560"], a:1, e:"(1+2+3)²=36; (4+5+6)²=225; માટે (7+8+9)² = 24² = 576."},
+  {p:"NMMS 2026", q:"ચાર જિલ્લામાં અનાજ ઉત્પાદન (ટનમાં) — A(ઘઉં 250, ચોખા 150), B(180, 220), C(300, 100), D(200, 280). ઘઉંના કુલ ઉત્પાદન અને ચોખાના કુલ ઉત્પાદન વચ્ચે કેટલો તફાવત છે?", o:["160 ટન","200 ટન","250 ટન","180 ટન"], a:3, e:"કુલ ઘઉં = 930 ટન, કુલ ચોખા = 750 ટન; તફાવત = 930 - 750 = 180 ટન."},
 
-        let resBox = document.getElementById('result-box');
-        resBox.style.display = 'block';
-        
-        let htmlContent = `🎉 <b>અભિનંદન! તમારો સ્કોર: ${score} / ${total} સાચા પડ્યા છે!</b>`;
-        
-        if (score < total) {
-            htmlContent += `<hr style="margin: 15px 0; border: 0; border-top: 1px solid #b2dfdb;"><b style="color: #c0392b;">💡 તમારા ખોટા પડેલા પ્રશ્નોના સાચા જવાબો અહીં તપાસો:</b>` + incorrectSummary;
-        } else {
-            htmlContent += `<br><br>🌟 અતિ ઉત્તમ! તમારા બધા જ પ્રશ્નો સાચા છે!`;
-        }
-        
-        resBox.innerHTML = htmlContent;
-        window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+  // ===== NMMS 2022-23 (31 થી 60) =====
+  {p:"NMMS 2022-23", q:"તાર્કિક રીતે ઉતરતા ક્રમમાં (હોદ્દાના ક્રમ મુજબ): 1. જિલ્લા શિક્ષણાધિકારી, 2. મામલતદાર, 3. કલેક્ટર, 4. તલાટી", o:["1 - 3 - 2 - 4","3 - 1 - 2 - 4","4 - 2 - 1 - 3","3 - 2 - 1 - 4"], a:1, e:"ઉતરતો ક્રમ: કલેક્ટર(3) → જિલ્લા શિક્ષણાધિકારી(1) → મામલતદાર(2) → તલાટી(4)."},
+  {p:"NMMS 2022-23", q:"ઉત્તરથી દક્ષિણ દિશા મુજબ ક્રમમાં ગોઠવો: 1. દિલ્હી, 2. જયપુર, 3. જમ્મુ, 4. મુંબઈ", o:["1 - 3 - 2 - 4","4 - 2 - 1 - 3","1 - 3 - 4 - 2","3 - 1 - 2 - 4"], a:3, e:"ઉત્તરથી દક્ષિણ: જમ્મુ(3) → દિલ્હી(1) → જયપુર(2) → મુંબઈ(4)."},
+  {p:"NMMS 2022-23", q:"ઉતરતા ક્રમમાં (લંબાઈ મુજબ): 1. સેન્ટીમીટર, 2. કિલોમીટર, 3. ફૂટ, 4. મિલિમીટર", o:["2 - 3 - 1 - 4","2 - 1 - 4 - 3","4 - 2 - 1 - 3","4 - 3 - 2 - 1"], a:0, e:"કિલોમીટર(2) > ફૂટ(3) > સેન્ટીમીટર(1) > મિલિમીટર(4)."},
+  {p:"NMMS 2022-23", q:"જો વર્ષ 2023 ની 12 મી ફેબ્રુઆરીએ રવિવાર હોય તો 12 મી ફેબ્રુઆરી 2024 ના રોજ કયો વાર હશે?", o:["મંગળવાર","રવિવાર","શનિવાર","સોમવાર"], a:3, e:"29 ફેબ્રુઆરી 2024 હજુ આવી ન હોવાથી 365 દિવસ ગણાય (+1 દિવસ) = સોમવાર."},
+  {p:"NMMS 2022-23", q:"માર્ચ મહિનો બુધવારથી શરૂ થતો હોય તો માર્ચ મહિના દરમિયાન કયા વાર પાંચ વખત આવશે?", o:["રવિવાર, સોમવાર, મંગળવાર","બુધવાર, ગુરૂવાર, શુક્રવાર","સોમવાર, મંગળવાર, બુધવાર","મંગળવાર, બુધવાર, ગુરૂવાર"], a:1, e:"31 દિવસના મહિનામાં 1, 2 અને 3 તારીખના વાર પાંચ વખત આવે (બુધ, ગુરુ, શુક્ર)."},
+  {p:"NMMS 2022-23", q:"વિમલ ઈશાનબાજુ પીઠ રાખી સીધી રેખામાં ચાલવાનું શરૂ કરે તો તે કઈ દિશા તરફ આગળ વધે?", o:["નૈઋત્ય","વાયવ્ય","અગ્નિ","પૂર્વ"], a:0, e:"ઈશાનની બરાબર સામેની દિશા નૈઋત્ય છે."},
+  {p:"NMMS 2022-23", q:"સૂર્યોદય સમયે અરુણ ઉત્તર દિશા તરફ મોં રાખીને ઊભો છે. તો તેનો પડછાયો કઈ દિશા તરફ પડશે?", o:["ઉત્તર","પશ્ચિમ","દક્ષિણ","પૂર્વ"], a:1, e:"સૂર્યોદય સમયે સૂર્ય પૂર્વમાં હોવાથી પડછાયો હંમેશા પશ્ચિમ દિશામાં પડે."},
+  {p:"NMMS 2022-23", q:"રમેશ એક સીધી હરોળમાં ડાબી બાજુથી ગણતાં 15 માં અને જમણી બાજુથી ગણતાં 8 માં સ્થાને છે. તો તે હરોળમાં કુલ કેટલા વિદ્યાર્થી હશે?", o:["23","21","કહી શકાય નહિ","22"], a:3, e:"15 + 8 - 1 = 22 વિદ્યાર્થીઓ."},
+  {p:"NMMS 2022-23", q:"ચાર છોકરીઓ પૈકી પીનાથી ઊંચું કોઈ નથી. મીના એ ટીના કરતાં ઊંચી છે પરંતુ રીના જેટલી ઊંચી નથી. સૌથી નીચી છોકરી કઈ હશે?", o:["ટીના","મીના","રીના","પીના"], a:0, e:"ઊંચાઈનો ક્રમ: પીના > રીના > મીના > ટીના. સૌથી નીચી ટીના."},
+  {p:"NMMS 2022-23", q:"દિનેશ અને રમેશની હાલની ઉંમરનો સરવાળો 31 છે. સાત વર્ષ પછી બંનેની ઉંમરનો સરવાળો કેટલો થશે?", o:["31","38","45","24"], a:2, e:"બંનેમાં 7-7 વર્ષ ઉમેરાતાં 31 + 7 + 7 = 45 વર્ષ થાય."},
+  {p:"NMMS 2022-23", q:"નીચેનામાંથી જુદો પડતો વિકલ્પ શોધો:", o:["8   32   4","7   21   3","5   43   9","4   28   7"], a:2, e:"8×4=32, 7×3=21, 4×7=28; પરંતુ 5×9=45 થાય, 43 નહીં."},
+  {p:"NMMS 2022-23", q:"નીચેનામાંથી જુદી પડતી સંખ્યા શોધો:", o:["27","64","81","125"], a:2, e:"27 (3³), 64 (4³), 125 (5³) પૂર્ણઘન છે, જ્યારે 81 (9²) પૂર્ણઘન નથી."},
+  {p:"NMMS 2022-23", q:"જો RAJU = ARUJ, BIHARI = IBAHIR થાય તો KUMKUM = ?", o:["UKKMMU","UKMKMU","UKKMUM","KUKMMU"], a:0, e:"બબ્બે અક્ષરોની અદલા-બદલી: KU→UK, MK→KM, UM→MU ⇒ UKKMMU."},
+  {p:"NMMS 2022-23", q:"જો TABLE = UBCMF, CHAIR = DIBJS તો SOFA = ?", o:["TPDB","RPGB","TPGB","RPGC"], a:2, e:"દરેક અક્ષર +1 આગળ વધે છે: S→T, O→P, F→G, A→B ⇒ TPGB."},
+  {p:"NMMS 2022-23", q:"જો BAD = YZW તો BEST = ?", o:["YVHG","YVGH","VYHG","VYGH"], a:0, e:"વિરુદ્ધ જોડીના અક્ષરો (A↔Z, B↔Y, E↔V, S↔H, T↔G): BEST = YVHG."},
+  {p:"NMMS 2022-23", q:"જો BEST = 251920, BAD = 214 તો GOOD = ?", o:["715154","715164","714154","716164"], a:0, e:"અક્ષરોના ક્રમ મુજબ G=7, O=15, O=15, D=4 ⇒ 715154."},
+  {p:"NMMS 2022-23", q:"ડોક્ટર : હોસ્પિટલ :: ? : શાળા", o:["વર્ગખંડ","શિક્ષક","પ્રાર્થના","વિદ્યાર્થી"], a:1, e:"ડોક્ટર હોસ્પિટલમાં સેવા આપે તેમ શિક્ષક શાળામાં."},
+  {p:"NMMS 2022-23", q:"સોડિયમ : તત્વ :: મીઠું : ?", o:["સંયોજન","NaCl","સફેદ","ખારાશ"], a:0, e:"સોડિયમ એ તત્વ છે અને મીઠું (NaCl) એ સંયોજન છે."},
+  {p:"NMMS 2022-23", q:"તાર્કિક ઉતરતા ક્રમમાં ગોઠવો: 1. વાક્ય, 2. શબ્દ, 3. અક્ષર, 4. ફકરો", o:["4 - 2 - 1 - 3","4 - 1 - 2 - 3","3 - 2 - 4 - 1","3 - 1 - 2 - 4"], a:1, e:"સૌથી મોટો ફકરો(4) → વાક્ય(1) → શબ્દ(2) → અક્ષર(3)."},
+  {p:"NMMS 2022-23", q:"તાર્કિક ઉતરતા ક્રમમાં ગોઠવો: 1. જિલ્લો, 2. રાજ્ય, 3. તાલુકો, 4. દેશ", o:["2 - 1 - 4 - 3","4 - 1 - 2 - 3","4 - 2 - 1 - 3","3 - 1 - 4 - 2"], a:2, e:"દેશ(4) → રાજ્ય(2) → જિલ્લો(1) → તાલુકો(3)."},
+  {p:"NMMS 2022-23", q:"જો '*' = '–', '#' = '×', '•' = '+' અને '★' = '÷' તો  36 ★ 9 • 3 # 2 * 9 = ?", o:["– 49","36 / 15","1","– 1"], a:2, e:"36 ÷ 9 + 3 × 2 - 9 = 4 + 6 - 9 = 1."},
+  {p:"NMMS 2022-23", q:"જો '*' = '–', '#' = '×', '•' = '+' અને '★' = '÷' તો  (16 # 4) • (12 ★ 2) = ?", o:["38","16","128","70"], a:3, e:"(16 × 4) + (12 ÷ 2) = 64 + 6 = 70."},
+  {p:"NMMS 2022-23", q:"6, 12, 36, ?, 720", o:["144","180","288","360"], a:0, e:"×2, ×3, ×4, ×5: 36 × 4 = 144 (અને 144 × 5 = 720)."},
+  {p:"NMMS 2022-23", q:"1, 4, 27, ?, 3125", o:["64","128","256","625"], a:2, e:"1¹, 2², 3³, 4⁴, 5⁵ ⇒ 4⁴ = 256."},
+  {p:"NMMS 2022-23", q:"1, 7, 21, ?, 73, 111", o:["42","43","47","63"], a:1, e:"તફાવત +6, +14, +22, +30, +38: 21 + 22 = 43."},
+  {p:"NMMS 2022-23", q:"2160, 360, ?, 18, 6", o:["72","54","180","216"], a:0, e:"÷6, ÷5, ÷4, ÷3: 360 ÷ 5 = 72 (અને 72 ÷ 4 = 18)."},
+  {p:"NMMS 2022-23", q:"510, 254, 126, ?, 30, 14", o:["63","62","60","61"], a:1, e:"દરેક પદ ÷ 2 - 1: 126 ÷ 2 - 1 = 63 - 1 = 62."},
+  {p:"NMMS 2022-23", q:"6, 24, 12, 6, 24, 2, ?, 1", o:["48","6","12","24"], a:0, e:"એકાંતરે પદો: (6, 12, 24, ?) ×2 થી 48; અને (24, 6, 2, 1) ÷4, ÷3, ÷2."},
+  {p:"NMMS 2022-23", q:"આપેલ 2×5 આકૃતિમાં વધુમાં વધુ કેટલા લંબચોરસ છે (જે ચોરસ ન હોય)?", svg:SVG_2022_Q75, o:["45","30","31","14"], a:2, e:"કુલ લંબચોરસ = (1+2)×(1+2+3+4+5) = 45; ચોરસ = 10+4 = 14; માટે ફક્ત લંબચોરસ = 45 - 14 = 31."},
+  {p:"NMMS 2022-23", q:"જો કોડ મુજબ વ=1, જ=2, ડ=3, સ=4, ન=5, દ=6, ગ=7, ણ=8, ર=9 હોય, તો સગવડ = ?", o:["4531","4513","4713","4371"], a:2, e:"સ=4, ગ=7, વ=1, ડ=3 ⇒ 4713."},
+
+  // ===== NMMS 2023-24 (61 થી 90) =====
+  {p:"NMMS 2023-24", q:"39, 31, 23, 15, ...........", o:["6","7","8","9"], a:1, e:"દરેક પદમાંથી 8 બાદ કરતાં 15 - 8 = 7."},
+  {p:"NMMS 2023-24", q:"6, 7, 13, 20, 33, ..........", o:["53","46","36","96"], a:0, e:"આગળના બે પદોનો સરવાળો: 20 + 33 = 53."},
+  {p:"NMMS 2023-24", q:"4, 16, 64, ..............., 1024", o:["80","128","256","512"], a:2, e:"દરેક પદને 4 વડે ગુણતાં 64 × 4 = 256."},
+  {p:"NMMS 2023-24", q:"17, 27, 47, 77, ...............", o:["87","97","107","117"], a:3, e:"તફાવત +10, +20, +30, +40: 77 + 40 = 117."},
+  {p:"NMMS 2023-24", q:"23, 32, 26, ..............., 29, 40, 32, 44", o:["27","28","35","36"], a:3, e:"એકાંતરે બે શ્રેણી: 23,26,29,32 (+3) અને 32, ?, 40, 44 (+4) ⇒ 36."},
+  {p:"NMMS 2023-24", q:"Y-આકારના કોયડા: (12, 20) → 8; (53, 7) → 15; તો (16, 84) → ?", o:["22","25","35","100"], a:1, e:"ઉપરની બે સંખ્યાનો સરવાળો ÷ 4: (16 + 84) ÷ 4 = 100 ÷ 4 = 25."},
+  {p:"NMMS 2023-24", q:"આપેલ વર્તુળોમાં પ્રશ્નાર્થ (?) ની જગ્યાએ કઈ સંખ્યા આવશે?", svg:SVG_2023_Q7, o:["6","5","4","3"], a:3, e:"(69+12)÷9 = 9; (42+12)÷9 = 6; માટે (19+8)÷9 = 27÷9 = 3."},
+  {p:"NMMS 2023-24", q:"ત્રણ ભાગવાળા વર્તુળો: (73, 37) → નીચે 36; (15, 51) → નીચે 36; તો (49, 94) → નીચે ?", o:["63","54","45","36"], a:2, e:"ઉપરની બંને સંખ્યાઓનો તફાવત: 94 - 49 = 45."},
+  {p:"NMMS 2023-24", q:"આપેલ આકૃતિમાં પ્રશ્નાર્થ (?) ના સ્થાને કઈ સંખ્યા આવશે?", svg:SVG_2023_Q9, o:["27","96","72","48"], a:0, e:"3×6=18 (ઊલટું 81); 7×4=28 (ઊલટું 82); તેમ 8×9=72 (અને 6×12=72) નું ઊલટું 27."},
+  {p:"NMMS 2023-24", q:"સાપુતારા : ગુજરાત :: નૈનીતાલ : ....................", o:["હિમાચલ પ્રદેશ","ઉત્તર પ્રદેશ","બિહાર","ઉત્તરાખંડ"], a:3, e:"સાપુતારા ગુજરાતમાં આવેલ છે, તેમ નૈનીતાલ ઉત્તરાખંડમાં આવેલ છે."},
+  {p:"NMMS 2023-24", q:"જો SWAN ને સાંકેતિક ભાષામાં 6215 અને SENSE ને 64564 લખાય, તો NEWS માટે કયો કોડ થશે?", o:["5426","5462","4526","5246"], a:0, e:"S=6, W=2, A=1, N=5, E=4 પરથી NEWS = 5426."},
+  {p:"NMMS 2023-24", q:"ચા : પાંદડા :: કોફી : ....................", o:["મૂળ","બીજ","ડાળી","ફૂલ"], a:1, e:"ચા પાંદડામાંથી બને છે, જ્યારે કોફી તેના બીજમાંથી બને છે."},
+  {p:"NMMS 2023-24", q:"બાકીનાથી અલગ પડતો શબ્દ શોધો: પાવો, બીન, વાંસળી, તંબુરો", o:["પાવો","બીન","વાંસળી","તંબુરો"], a:3, e:"પાવો, બીન અને વાંસળી ફૂંકથી વાગતા (સુષિર) વાદ્યો છે; તંબુરો તાર વાદ્ય છે."},
+  {p:"NMMS 2023-24", q:"બાકીનાથી અલગ પડતો શબ્દ શોધો: હેક્ટર, એકર, ચોરસમીટર, કિલોમીટર", o:["હેક્ટર","એકર","ચોરસમીટર","કિલોમીટર"], a:3, e:"હેક્ટર, એકર, ચો.મી. ક્ષેત્રફળના એકમો છે, જ્યારે કિલોમીટર લંબાઈ/અંતરનો એકમ છે."},
+  {p:"NMMS 2023-24", q:"બાકીનાથી અલગ પડતો વિકલ્પ શોધો: રતાંધણાપણું, સ્કર્વી, રંગઅંધતા, મોતીયો", o:["રતાંધણાપણું","સ્કર્વી","રંગઅંધતા","મોતીયો"], a:1, e:"બાકીના ત્રણેય આંખના રોગ છે, જ્યારે સ્કર્વી વિટામિન-C ની ઊણપથી પેઢામાં થતો રોગ છે."},
+  {p:"NMMS 2023-24", q:"નીચેનામાંથી કઈ જોડી ખોટી છે, તે શોધો:", o:["અમદાવાદ - સાબરમતી","વડોદરા - વિશ્વામિત્રી","રાજકોટ - ભાદર","ભરૂચ - નર્મદા"], a:2, e:"રાજકોટ આજી નદીના કિનારે વસેલું છે, ભાદર નહીં."},
+  {p:"NMMS 2023-24", q:"નીચેનામાંથી કઈ જોડી તહેવાર અને માસ પ્રમાણે ખોટી છે, તે શોધો:", o:["મહા - મહાશિવરાત્રી","ફાગણ - હોળી","ચૈત્ર - રામનવમી","વૈશાખ - રક્ષાબંધન"], a:3, e:"રક્ષાબંધન શ્રાવણ માસમાં આવે છે, વૈશાખમાં નહીં."},
+  {p:"NMMS 2023-24", q:"આકૃતિમાં ત્રિકોણ = રમતવીર, વર્તુળ = નૃત્યકાર અને લંબચોરસ = સંગીતકાર સૂચવે છે. કોણ સંગીતકાર છે, પણ નૃત્યકાર નથી?", svg:SVG_2023_VENN, o:["S","Q","R","A"], a:1, e:"Q લંબચોરસમાં છે પરંતુ વર્તુળની બહાર હોવાથી નૃત્યકાર નથી."},
+  {p:"NMMS 2023-24", q:"ઉપરની વેન આકૃતિ મુજબ કોણ રમતવીર નથી અને નૃત્યકાર પણ નથી?", o:["P","A","R","M"], a:3, e:"M ત્રિકોણ અને વર્તુળ બંનેની બહાર (ફક્ત લંબચોરસમાં) છે."},
+  {p:"NMMS 2023-24", q:"ઉપરની વેન આકૃતિ મુજબ નૃત્યકાર અને રમતવીર બંને હોય (પણ સંગીતકાર ન હોય), તે કોણ છે?", o:["P","Q","R","M"], a:0, e:"P ત્રિકોણ અને વર્તુળ બંનેની અંદર છે."},
+  {p:"NMMS 2023-24", q:"જો એક મહિનામાં 6ઠ્ઠી તારીખે મંગળવાર હોય, તો 12મી અને 18મી તારીખે અનુક્રમે કયા વાર આવશે?", o:["મંગળવાર, શુક્રવાર","સોમવાર, રવિવાર","સોમવાર, શનિવાર","બુધવાર, ગુરુવાર"], a:1, e:"6+7=13મીએ મંગળવાર માટે 12મીએ સોમવાર; 20મીએ મંગળવાર માટે 18મીએ રવિવાર."},
+  {p:"NMMS 2023-24", q:"P એ Q નો પિતા છે, પણ Q એ P નો પુત્ર નથી. તો Q નો P સાથે સંબંધ કયો હશે?", o:["માતા","પુત્રી","પુત્ર","પિતા"], a:1, e:"P પિતા છે અને Q પુત્ર નથી એટલે Q એ P ની પુત્રી જ હશે."},
+  {p:"NMMS 2023-24", q:"એક વર્તુળમાં 4 વ્યાસ દોરી 8 સરખા ભાગ કરવામાં આવ્યા છે. આ આકૃતિમાં કુલ કેટલા અર્ધવર્તુળ આવેલા છે?", o:["4","6","8","10"], a:2, e:"દરેક વ્યાસ 2 અર્ધવર્તુળ બનાવે છે, માટે 4 × 2 = 8 અર્ધવર્તુળ."},
+  {p:"NMMS 2023-24", q:"53, 53, 40, 40, 27, 27, ............... ?", o:["12","14","27","53"], a:1, e:"જોડીમાં 13 નો ઘટાડો: 53 - 13 = 40, 40 - 13 = 27, 27 - 13 = 14."},
+  {p:"NMMS 2023-24", q:"AZ, CX, FU, ............... ?", o:["IR","IV","JQ","KP"], a:2, e:"A(+2)→C(+3)→F(+4)→J, અને J નો વિરુદ્ધ અક્ષર Q ⇒ JQ."},
+  {p:"NMMS 2023-24", q:"રામાયણ : વાલ્મીકિ :: મહાભારત : ....................", o:["વેદ વ્યાસ","શ્રીકૃષ્ણ","ગીતા","યુદ્ધ"], a:0, e:"રામાયણના રચયિતા વાલ્મીકિ, તેમ મહાભારતના રચયિતા વેદ વ્યાસ."},
+  {p:"NMMS 2023-24", q:"અર્થપૂર્ણ ક્રમમાં ગોઠવો: 1. ગુંદર (પલ્પ), 2. કાગળ, 3. લાકડીનો ભારો, 4. વન", o:["4, 3, 1, 2","1, 3, 4, 2","2, 3, 4, 1","4, 2, 3, 1"], a:0, e:"વન(4) → લાકડીનો ભારો(3) → ગુંદર/પલ્પ(1) → કાગળ(2)."},
+  {p:"NMMS 2023-24", q:"રાજનના પિતાની ઉંમર રાજનની ઉંમરની 4 ગણી છે. રાજન 10 વર્ષનો છે. 5 વર્ષ પહેલાં રાજનના પિતાની ઉંમર રાજનની ઉંમરની કેટલા ગણી હશે?", o:["4 ગણી","5 ગણી","7 ગણી","10 ગણી"], a:2, e:"હાલ રાજન=10, પિતા=40. 5 વર્ષ પહેલાં રાજન=5, પિતા=35 ⇒ 35 ÷ 5 = 7 ગણી."},
+  {p:"NMMS 2023-24", q:"એક કરોડમાં કેટલા દસ હજાર હોય છે?", o:["10","100","1000","10000"], a:2, e:"1,00,00,000 ÷ 10,000 = 1000."},
+  {p:"NMMS 2023-24", q:"કોઈ એક સંખ્યાના 30 ટકાના 30 ટકા જો 54 હોય, તો તે સંખ્યા કઈ હશે?", o:["900","800","700","600"], a:3, e:"x × (30/100) × (30/100) = 54 ⇒ 9x/100 = 54 ⇒ x = 600."}
+];
+
+function renderQuiz() {
+    const form = document.getElementById('quizForm');
+    const letters = ['A', 'B', 'C', 'D'];
+    form.innerHTML = QUESTIONS.map((item, idx) => {
+        const qNum = idx + 1;
+        const optsHtml = item.o.map((opt, oi) =>
+            `<label><input type="radio" name="q${qNum}" value="${oi}" onchange="updateCount()"> ${letters[oi]}) ${opt}</label>`
+        ).join('');
+        return `
+        <div class="question-box" data-idx="${idx}">
+            <span class="paper-tag">${item.p}</span>
+            <div class="question-title">${qNum}. ${item.q}</div>
+            ${item.svg ? `<div class="q-svg">${item.svg}</div>` : ''}
+            <div class="options">${optsHtml}</div>
+        </div>`;
+    }).join('');
+}
+
+function updateCount() {
+    let answered = 0;
+    for (let i = 1; i <= QUESTIONS.length; i++) {
+        if (document.querySelector(`input[name="q${i}"]:checked`)) answered++;
     }
+    document.getElementById('answeredCount').innerText = `જવાબ આપેલ: ${answered} / ${QUESTIONS.length}`;
+}
+
+function checkScore() {
+    let score = 0;
+    let total = QUESTIONS.length;
+    let incorrectSummary = "";
+    const letters = ['A', 'B', 'C', 'D'];
+
+    QUESTIONS.forEach((item, idx) => {
+        const qNum = idx + 1;
+        const selected = document.querySelector(`input[name="q${qNum}"]:checked`);
+        const correctText = `${letters[item.a]}) ${item.o[item.a]}`;
+
+        if (selected) {
+            const userIdx = parseInt(selected.value, 10);
+            if (userIdx === item.a) {
+                score++;
+            } else {
+                incorrectSummary += `<div class="summary-item"><strong>પ્રશ્ન ${qNum} (${item.p}):</strong> ${item.q}<br>❌ તમારો જવાબ: ${letters[userIdx]}) ${item.o[userIdx]}<br>✅ <b>સાચો જવાબ:</b> ${correctText}<br>💡 <i>સમજૂતી: ${item.e}</i></div>`;
+            }
+        } else {
+            incorrectSummary += `<div class="summary-item"><strong>પ્રશ્ન ${qNum} (${item.p}):</strong> ${item.q}<br>❌ તમે જવાબ આપ્યો નથી.<br>✅ <b>સાચો જવાબ:</b> ${correctText}<br>💡 <i>સમજૂતી: ${item.e}</i></div>`;
+        }
+    });
+
+    const pct = ((score / total) * 100).toFixed(1);
+    const resBox = document.getElementById('result-box');
+    resBox.style.display = 'block';
+
+    let htmlContent = `🎉 <b>અભિનંદન! તમારો સ્કોર: ${score} / ${total} (${pct}%) સાચા પડ્યા છે!</b>`;
+    if (score < total) {
+        htmlContent += `<hr style="margin: 15px 0; border: 0; border-top: 1px solid #b2dfdb;"><b style="color: #c0392b;">💡 તમારા ખોટા કે બાકી રહેલા પ્રશ્નોના સાચા જવાબ અને સમજૂતી:</b>` + incorrectSummary;
+    } else {
+        htmlContent += `<br><br>🌟 અતિ ઉત્તમ! તમારા બધા જ 90 પ્રશ્નો સાચા છે!`;
+    }
+
+    resBox.innerHTML = htmlContent;
+    resBox.scrollIntoView({ behavior: 'smooth' });
+}
+
+renderQuiz();
 </script>
 
 </body>
